@@ -1,0 +1,98 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_iron_sword"}
+			}
+			],
+			"weight":4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wooden_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_wooden_sword"}
+			}
+			],
+			"weight":4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_stone_sword"}
+			}
+			],
+			"weight":4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_gold_sword"}
+			}
+			],
+			"weight":4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_copper_sword"}
+			}
+			],
+			"weight":1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_exposed_copper_sword"}
+			}
+			],
+			"weight":1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_weathered_copper_sword"}
+			}
+			],
+			"weight":1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+		  "modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {"item_model":"siscu_se:baby_oxidised_copper_sword"}
+			}
+			],
+			"weight":1
+        }
+		]
+	}
+  ],
+  "modifier": "siscu:entity/natural_enchantment_chance"
+}

@@ -11,8 +11,10 @@ execute if entity @a[scores={siscu.tofu_boost_1=1..}] run schedule function sisc
 # Update old fire springs to Smithed conventions
 execute as @e[type=#siscu:fire_spring,tag=fire_spring] run function siscu:blocks/fire_spring/update_old
 
-# Update old boat banners
+# Update old boats with banners
 execute as @e[type=item_display,tag=boat_flag] run tag @s add siscu.boat_flag
+# Old boats (v1.1.0)
+execute as @e[type=item_display,tag=siscu.boat_flag,tag=!siscu.fixed] if predicate siscu:entities/is_riding_boat at @s run function siscu:entities/boat/kill_flag_old
 
 # Fix flags
 

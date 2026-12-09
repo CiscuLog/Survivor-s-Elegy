@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "siscu:chimney",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 485847456,
+    "separation": 3,
+    "spacing": 16,
+    "exclusion_zone": {
+      "other_set": "nether_complexes",
+      "chunk_count": 7
+    }
+  }
+}

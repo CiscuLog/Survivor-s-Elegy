@@ -2,6 +2,7 @@
 # Technical
 # mutable and reusable scores
 function siscu:technical/scoreboards/add_scoreboard {name:"siscu.volatile", type:"dummy", display: {"text":"Volatile Data","color":"light_purple"}}
+function siscu:technical/scoreboards/add_scoreboard {name:"siscu.timers", type:"dummy", display: {text:"Timers",color: "gold"}}
 # fixed scores, read-only
 function siscu:technical/scoreboards/add_scoreboard {name:"siscu.integer", type:"dummy", display: {"text":"Int","color":"gold"}}
 # config data, writable via config menu

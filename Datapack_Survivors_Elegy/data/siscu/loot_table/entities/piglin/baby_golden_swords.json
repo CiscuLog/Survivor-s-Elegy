@@ -1,0 +1,15 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_sword",
+          "modifier": 
+          { "type": "minecraft:set_components", "components": {"item_model":"siscu_se:baby_gold_sword"} }
+        }
+      ]
+    }
+  ]
+}

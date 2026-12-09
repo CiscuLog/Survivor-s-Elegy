@@ -1,0 +1,10 @@
+{
+    "values": [
+        "chests/woodland_mansion",
+        "chests/igloo_chest",
+        {
+            "id": "myriad:chests/woodland_mansion/common",
+            "required": false
+        }
+    ]
+}

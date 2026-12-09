@@ -1,0 +1,7 @@
+{
+  "values": [
+    "basalt_deltas",
+    {"id": "incendium:ash_barrens","required": false},
+    {"id": "incendium:volcanic_deltas","required": false}
+  ]
+}

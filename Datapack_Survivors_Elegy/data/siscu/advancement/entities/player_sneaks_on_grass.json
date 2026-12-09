@@ -19,6 +19,6 @@
 	  }
 	},
 	"rewards": {
-		"function": "siscu:entities/player/grass_stealth/sneak_on_grass"
+		"function": "siscu:entities/player/grass_stealth/advancement"
 	}
 }

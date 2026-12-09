@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "siscu:piglin_crevice",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 23676734,
+    "separation": 8,
+    "spacing": 27,
+    "exclusion_zone": {
+      "other_set": "nether_complexes",
+      "chunk_count": 10
+    }
+  }
+}

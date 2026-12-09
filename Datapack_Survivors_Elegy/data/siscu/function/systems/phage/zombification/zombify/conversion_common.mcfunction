@@ -1,5 +1,6 @@
 
 function siscu:entities/generic/transformation with storage siscu:volatile data
+data remove storage siscu:volatile data
 
 execute as @n[tag=siscu.new_zombified] if predicate siscu:entities/has_wax_armor run function siscu:systems/phage/zombification/zombify/wax_armor
 

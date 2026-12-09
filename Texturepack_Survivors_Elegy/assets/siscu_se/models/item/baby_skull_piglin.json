@@ -1,9 +1,72 @@
 {
+	"format_version": "26.3",
+	"credit": "Made by CiscuLog with Blockbench",
 	"parent": "siscu_se:item/piglin_skull",
-	"display": {
-		"head": {
-			"translation": [0, 2.5, 0],
-			"scale": [2.4, 2.4, 2.4]
+	"texture_size": [64, 16],
+	"textures": {
+		"0": "siscu_se:item/skulls_piglin/piglin_skull_baby",
+		"particle": "siscu_se:item/skulls_piglin/piglin_skull_baby"
+	},
+	"elements": [
+		{
+			"from": [3, 4, 4.5],
+			"to": [12, 10, 11.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 0.5]},
+			"faces": {
+				"north": {"uv": [1.75, 7, 4, 13], "texture": "#0"},
+				"east": {"uv": [0, 7, 1.75, 13], "texture": "#0"},
+				"south": {"uv": [5.75, 7, 8, 13], "texture": "#0"},
+				"west": {"uv": [4, 7, 5.75, 13], "texture": "#0"},
+				"up": {"uv": [4, 7, 1.75, 0], "texture": "#0"},
+				"down": {"uv": [6.25, 0, 4, 7], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 4, 3.5],
+			"to": [9, 7, 4.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 4, 3.5]},
+			"faces": {
+				"north": {"uv": [6.75, 2, 7.5, 5], "texture": "#0"},
+				"east": {"uv": [6.5, 2, 6.75, 5], "texture": "#0"},
+				"south": {"uv": [7.75, 2, 8.5, 5], "texture": "#0"},
+				"west": {"uv": [7.5, 2, 7.75, 5], "texture": "#0"},
+				"up": {"uv": [7.5, 2, 6.75, 1], "texture": "#0"},
+				"down": {"uv": [8.25, 1, 7.5, 2], "texture": "#0"}
+			}
 		}
-	}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.4, 0.4, 0.4]
+		},
+		"ground": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [30, -135, 0]
+		},
+		"head": {
+			"translation": [0, 5.5, 0],
+			"scale": [3, 3, 3]
+		}
+	},
+	"groups": [
+		0,
+		1,
+		{
+			"name": "group",
+			"origin": [0, 4, 3],
+			"scope": 0,
+			"color": 0,
+			"children": []
+		}
+	]
 }

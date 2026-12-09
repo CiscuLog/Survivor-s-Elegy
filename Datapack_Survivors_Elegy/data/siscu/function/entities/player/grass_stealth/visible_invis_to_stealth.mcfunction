@@ -6,4 +6,4 @@ execute unless block ~ ~1 ~ #siscu:grass_stealth_valid run return 0
 execute unless predicate siscu:entities/is_sneaking run return 0
 
 scoreboard players set @s siscu.grass_stealth 40
-function siscu:entities/player/grass_stealth/sneak_on_grass
+#function siscu:entities/player/grass_stealth/sneak_on_grass

@@ -1,0 +1,30 @@
+{
+	"pools": [
+	{
+		"rolls": 1,
+		"entries": [
+		{
+			"type": "minecraft:item",
+			"name": "minecraft:goat_horn",
+			"modifier": [
+			{
+				"type": "set_components",
+				"components": {
+					"item_name": {"translate":"item.addon.copper_horn"},
+					"item_model":"addon:copper_horn",
+					"custom_data":{
+						"SE_data":{
+							"Oxidation": 0,
+							"oxidisable":{
+								"item_names": ["item.addon.copper_horn","item.addon.exposed_copper_horn","item.addon.weathered_copper_horn","item.addon.oxidised_copper_horn"], 
+								"item_models": ["siscu_se:copper_horn/base","siscu_se:copper_horn/base_exposed","siscu_se:copper_horn/base_weathered","siscu_se:copper_horn/base_oxidised"]}
+						}
+					}
+				}
+			}
+			]
+		}
+		]
+	}
+	]
+}

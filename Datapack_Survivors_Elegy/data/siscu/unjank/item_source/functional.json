@@ -1,0 +1,10 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/functional/shutters", "type": "unjank:loot" },
+    { "loot": "siscu:items/functional/sculk_plantoid", "type": "unjank:loot" },
+    { "loot": "siscu:items/functional/mirage_bottle", "type": "unjank:loot" },
+    { "loot": "siscu:items/functional/hoglin_head", "type": "unjank:loot" },
+    { "loot": "siscu:items/functional/zoglin_head", "type": "unjank:loot" }
+  ]
+}

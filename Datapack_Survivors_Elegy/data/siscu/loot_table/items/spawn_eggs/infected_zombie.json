@@ -12,7 +12,7 @@
 				"components": {
 					"item_model":"siscu_se:infected_zombie",
 					"item_name":{"translate":"item.siscu.spawn_egg_infected_zombie"},
-					"entity_data":{"id":"zombie","Tags":["siscu.special","siscu.infected_zombie","siscu.unequipped"]}
+					"entity_data":{"id":"zombie","Tags":["siscu.special","siscu.infected_zombie","siscu.unequipped","siscu.process_entity_anyway"]}
 				}
 			},
 			"siscu:tooltip"

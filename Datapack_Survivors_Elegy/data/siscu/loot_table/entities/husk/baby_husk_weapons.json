@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "siscu:entities/zombie/baby_zombie_weapons"
+        }
+      ]
+    }
+  ],
+  "modifier": "siscu:entity/natural_enchantment_chance"
+}

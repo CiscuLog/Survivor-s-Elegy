@@ -1,9 +1,4 @@
 {
-	"parent": "siscu_se:item/piglin_skull_withered",
-	"display": {
-		"head": {
-			"translation": [0, 2.5, 0],
-			"scale": [2.4, 2.4, 2.4]
-		}
-	}
+	"parent": "siscu_se:item/baby_skull_piglin",
+	"textures": {"0": "siscu_se:item/skulls_piglin/piglin_skull_withered_baby"}
 }

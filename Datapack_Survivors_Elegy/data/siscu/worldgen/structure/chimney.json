@@ -1,0 +1,12 @@
+{
+  "biomes": "#siscu:has_structure/chimney",
+  "step": "raw_generation",
+  "type": "jigsaw",
+  "start_pool": "siscu:nether/chimney/bottom",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {},
+  "max_distance_from_center": {"horizontal": 40},
+  "size": 3,
+  "start_height": {"type": "constant","value": {"absolute": 5}},
+  "use_expansion_hack": false
+}

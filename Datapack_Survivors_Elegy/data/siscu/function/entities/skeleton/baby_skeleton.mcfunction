@@ -7,4 +7,6 @@ item modify entity @s armor.head {type:"set_enchantments","enchantments":{"siscu
 item modify entity @s armor.head {type:"set_components",components:{"enchantment_glint_override":false}}
 execute if entity @s[tag=siscu.converted] run return 0 
 attribute @s minecraft:scale base set 0.5
-function siscu:entities/zombie/baby_zombie
+
+function siscu:entities/generic/baby_undead_modifications
+

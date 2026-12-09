@@ -1,0 +1,15 @@
+{
+  "name": "siscu:nether_fortress/bridges/bridge",
+  "fallback": "empty",
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "siscu:nether_fortress/bridges/terminator_1",
+        "processors": "siscu:nether_fortress",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ]
+}

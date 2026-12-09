@@ -1,0 +1,61 @@
+{
+    "processors": [
+        {
+            "processor_type": "protected_blocks",
+            "value": "#siscu:withered_grounds_ignore"
+        },
+        {
+            "processor_type": "blackstone_replace"
+        },
+        {
+            "processor_type": "rule",
+            "rules": [
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "tag_match","tag": "siscu:withered_grounds_air"},
+                    "output_state": "air"
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "tag_match","tag": "siscu:withered_grounds_smooth_basalt"},
+                    "output_state": {"id": "smooth_basalt"}
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "tag_match","tag": "siscu:withered_grounds_basalt"},
+                    "output_state": {"id": "basalt"}
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "tag_match","tag": "siscu:withered_grounds_pale_hanging_moss"},
+                    "output_state": {"id": "pale_hanging_moss","properties": {"tip": "false"}}
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "tag_match","tag": "siscu:withered_grounds_pale_hanging_moss_tip"},
+                    "output_state": {"id": "pale_hanging_moss","properties": {"tip": "true"}}
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "block_match","block": "shroomlight"},
+                    "output_state": {"id": "crying_obsidian"}
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "tag_match","tag": "fences"},
+                    "output_state": {"id": "blackstone_wall"}
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "block_match","block": "nether_quartz_ore"},
+                    "output_state": {"id": "coal_block"}
+                },
+                {
+                    "input_predicate": {"predicate_type": "always_true"},
+                    "location_predicate": {"predicate_type": "tag_match","tag": "ores"},
+                    "output_state": {"id": "gilded_blackstone"}
+                }
+            ]
+        }
+    ]
+}

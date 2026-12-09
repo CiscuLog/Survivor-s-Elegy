@@ -12,7 +12,7 @@
 				"components": {
 					"item_model":"siscu_se:stray_zombie",
 					"item_name":{"translate":"item.siscu.spawn_egg_stray_zombie"},
-					"entity_data":{"id":"zombie","Tags":["siscu.special","siscu.stray_zombie","siscu.unequipped"]}
+					"entity_data":{"id":"zombie","Tags":["siscu.special","siscu.stray_zombie","siscu.unequipped","siscu.process_entity_anyway"]}
 				}
 			},
 			"siscu:tooltip"

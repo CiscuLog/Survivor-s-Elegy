@@ -1,0 +1,21 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/food/frog_leg", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/bass", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/catfish", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/fish", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/hake", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/koi", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/pufferfish", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/trout", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/tuna", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/turbot", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/warped_gall", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/crimson_stew", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/warped_stew", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/ancient_tofu", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/drowned_flesh", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/husk_flesh", "type": "unjank:loot" }
+  ]
+}

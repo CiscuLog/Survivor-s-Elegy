@@ -14,4 +14,4 @@ execute if score rotting siscu.integer matches 1 as @e[type=#siscu:rotting_mobs_
 
 ## Withering ##
 execute as @e[type=#siscu:withering_convertible,tag=!smithed.entity] if score @s siscu.withering matches 10.. at @s run function siscu:systems/withering/conversion/skeleton
-execute as @e[type=#siscu:withering_convertible_variants,predicate=siscu:entities/is_skeleton_variant] if score @s siscu.withering matches 20.. at @s run return run function siscu:systems/withering/conversion/generic with entity @s
+execute as @e[type=#siscu:withering_convertible_variants,predicate=siscu:entities/is_skeleton_variant,scores={siscu.withering=20..}] at @s run return run function siscu:systems/withering/conversion/generic with entity @s

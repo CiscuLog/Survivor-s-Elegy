@@ -1,0 +1,34 @@
+{
+    "pools": [
+      {
+        "rolls": 1,
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:buried_treasure_map",
+            "modifier": [
+              {
+                "type": "minecraft:exploration_map",
+                "destination": "siscu:withered_grounds",
+                "decoration": "red_x",
+                "skip_existing_chunks": false
+              },
+              {
+                "type": "minecraft:set_components",
+                "components": {
+                  "item_model": "compass",
+                  "enchantment_glint_override": true,
+                  "custom_name": {"italic":true,"translate":"item.siscu.withered_grounds_compass"},
+                  "lore": [{"translate": "text.siscu.hold_to_stabilise","color": "gray","italic": false}],
+                  "tooltip_display": {"hidden_components": ["map_id"]},
+                  "custom_data": {"SE_data":{"id":"siscu:withered_grounds_compass","unset":true,"dimension":"minecraft:the_nether","model":"compass","name":"item.siscu.chimney_compass"}}
+                }
+              },
+              "siscu:tooltip"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+  

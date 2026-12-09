@@ -1,4 +1,7 @@
 {
     "type": "any_of",
-    "terms": [ "siscu:entities/is_holding_copper_tool","siscu:entities/is_wearing_copper_armor" ]
+    "terms": [ 
+        "siscu:entities/is_holding_oxidisable_tool",
+        "siscu:entities/is_wearing_oxidisable_armor"
+    ]
 }

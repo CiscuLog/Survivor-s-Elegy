@@ -1,0 +1,12 @@
+{
+    "values": [
+        "stone",
+        "sand",
+        "gravel",
+        "sulfur","potent_sulfur",
+        "red_mushroom_block",
+        "brown_mushroom_block",
+        "warped_wart_block",
+        "nether_wart_block"
+    ]
+}

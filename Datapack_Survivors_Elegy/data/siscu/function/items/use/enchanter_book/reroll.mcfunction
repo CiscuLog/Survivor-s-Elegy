@@ -16,7 +16,6 @@ execute as @n[type=item_frame,tag=siscu.enchantment] run data modify entity @s I
 execute if score @s siscu.volatile matches 30.. run function siscu:items/use/enchanter_book/clear_materials {amount:3}
 execute if score @s siscu.volatile matches 20..29 run function siscu:items/use/enchanter_book/clear_materials {amount:2}
 execute if score @s siscu.volatile matches 0..19 run function siscu:items/use/enchanter_book/clear_materials {amount:1}
-#function siscu:items/use/enchanter_book/clear_materials {amount:1}
 
 # Replace Item
 item replace entity @s weapon.mainhand from entity @n[type=item_frame,tag=siscu.enchantment] contents

@@ -1,0 +1,15 @@
+{
+    "name": "siscu:nether/chimney/half1",
+    "elements": [
+        {
+            "element": {
+                "element_type": "legacy_single_pool_element",
+                "location": "siscu:nether/chimney/half1",
+                "processors": "empty",
+                "projection": "rigid"
+            },
+            "weight": 1
+        }
+    ],
+    "fallback": "empty"
+}

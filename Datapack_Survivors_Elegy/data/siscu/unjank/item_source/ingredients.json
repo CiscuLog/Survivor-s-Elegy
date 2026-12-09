@@ -1,0 +1,10 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/ingredients/withered_bone", "type": "unjank:loot" },
+    { "loot": "siscu:items/ingredients/tablet_mending", "type": "unjank:loot" },
+    { "loot": "siscu:items/ingredients/tablet_frost_walker", "type": "unjank:loot" },
+    { "loot": "siscu:items/ingredients/tablet_binding", "type": "unjank:loot" },
+    { "loot": "siscu:items/ingredients/tablet_vanishing", "type": "unjank:loot" }
+  ]
+}

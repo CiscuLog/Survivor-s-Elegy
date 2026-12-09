@@ -9,10 +9,13 @@ execute if score librarian_mending_nerf siscu.integer matches 0 run tellraw @s [
 execute if score librarian_mending_nerf siscu.integer matches 1 run tellraw @s [{"text":"- Librarian Mending trade nerf is: ","color":"gold","bold":false,"hover_event":{"action":"show_text","value":{"text":"Removes Librarians selling Mending Enchanted Books"}}},{"text":"[ Enabled ]","color":"green","bold":true,"click_event":{"action":"run_command","command":"/function siscu:entities/config/librarian_mending_nerf/radical"},"hover_event":{"action":"show_text","value":{"text":"New librarians will not have this trade"}}}]
 execute if score librarian_mending_nerf siscu.integer matches 2 run tellraw @s [{"text":"- Librarian Mending trade nerf is: ","color":"gold","bold":false,"hover_event":{"action":"show_text","value":{"text":"Removes Librarians selling Mending Enchanted Books"}}},{"text":"[ \u26A0Radical\u26A0 ]","color":"yellow","bold":true,"click_event":{"action":"run_command","command":"/function siscu:entities/config/librarian_mending_nerf/disable"},"hover_event":{"action":"show_text","value":{"text":"All existing Villagers will remove this trade from their list\nThis will be updated when looking at any Villager with this trade"}}}]
 
-execute if score warden_retreat siscu.integer matches 0 run tellraw @s [{"text":"- Wardens retreating is: ","color":"gold","bold":false,"hover_event":{"action":"show_text","value":{"text":"Allows Wardens retreating from the fight when its health is too low"}}},{"text":"[ Disabled ]","color":"red","bold":true,"click_event":{"action":"run_command","command":"/function siscu:entities/config/warden_retreat/enable"},"hover_event":{"action":"show_text","value":{"text":"Click to change"}}}]
-execute if score warden_retreat siscu.integer matches 1 run tellraw @s [{"text":"- Wardens retreating is: ","color":"gold","bold":false,"hover_event":{"action":"show_text","value":{"text":"Allows Wardens retreating from the fight when its health is too low"}}},{"text":"[ Enabled ]","color":"green","bold":true,"click_event":{"action":"run_command","command":"/function siscu:entities/config/warden_retreat/disable"},"hover_event":{"action":"show_text","value":{"text":"Click to change"}}}]
+# warden retreat
+function siscu:entities/warden/warden_retreat/main {menu: "siscu:entities/config/menu"}
 
-execute if score fire_springs_enabled siscu.integer matches 0 run tellraw @s [{"text":"- Fire Springs are: ","color":"gold","bold":false,"hover_event":{"action":"show_text","value":{"text":"Enables new fire springs naturally spawning on metamorphic biomes"}}},{"text":"[ Disabled ]","color":"red","bold":true,"click_event":{"action":"run_command","command":"/function siscu:entities/config/fire_springs/enable"},"hover_event":{"action":"show_text","value":{"text":"Click to change"}}}]
-execute if score fire_springs_enabled siscu.integer matches 1 run tellraw @s [{"text":"- Fire Springs are: ","color":"gold","bold":false,"hover_event":{"action":"show_text","value":{"text":"Enables new fire springs naturally spawning on metamorphic biomes"}}},{"text":"[ Enabled ]","color":"green","bold":true,"click_event":{"action":"run_command","command":"/function siscu:entities/config/fire_springs/disable"},"hover_event":{"action":"show_text","value":{"text":"Click to change"}}}]
+# fire springs
+function siscu:blocks/fire_spring/config/main {menu: "siscu:entities/config/menu"}
+
+# fishing items
+function siscu:entities/enderman/block_pick/config/main {menu: "siscu:entities/config/menu"}
 
 tellraw @s [{"text":""}]

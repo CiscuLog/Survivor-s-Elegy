@@ -1,6 +1,8 @@
 advancement revoke @s only siscu:interactions/mirage_display
 tag @s add siscu.mirage_interacting
 
+execute at @s as @e[type=interaction,tag=siscu.mirage,distance=..5] unless entity @s[tag=smithed.entity] if entity @s[tag=!siscu.entity] at @s run function siscu:entities/mirage_display/version_upgrade
+
 execute if items entity @s weapon.* glass_bottle if predicate siscu:entities/is_sneaking run tag @s add siscu.bottle
 execute if entity @s[tag=siscu.bottle,gamemode=!creative] run clear @s glass_bottle 1
 execute if entity @s[tag=siscu.bottle] as @e[type=interaction,tag=siscu.mirage] if data entity @s interaction at @s run function siscu:entities/mirage_display/bottle_up

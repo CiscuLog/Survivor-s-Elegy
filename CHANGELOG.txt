@@ -1,6 +1,44 @@
 
 Compatible Minecraft versions: 26.3
 
+Survivor's Elegy v1.1.4 (09/12/2026)
++ Added Ancient Shields can passively oxidise like any other copper gear item
++ Added baby skeleton spawn eggs
++ Added back: Igloo basement chests contain Phage Arrows
++ Added creative tabs for SE's items. Accessible only when using the "Unjank" mod
++ Added Endermen spawn holding blocks can be toggled in the "Entity Tweaks" menu
++ Added function tag `#siscu:items/interrupts_oxidisation`. Executes when an item is about to be oxidised. Returning 1 in any of the functions will interrupt the oxidisation process
++ Added functions `siscu:addons/dev/oxidise_handheld_item` and `siscu:addons/dev/deoxidise_handheld_item`. They can be called to immediately change the oxidisation of the item on the player's mainhand. If it cannot be altered, an alert message will be returned in chat
++ Added Incendium compatibility: Fire springs can now spawn in Ash Barrens, Infernal Dunes and Volcanic Deltas
++ Added Incendium compatibility: Withering and Warped Poisoning halts when in Inverted Forests
++ Added oxidisable items are data driven. A third-party datapack can add an oxidisable item as long as it has the custom data fields: 
+  ```
+  {SE_data: {oxidisable: {
+    item_names: ["base_name","exposed_name","weathered_name","oxidised_name"], 
+    item_models: ["base_model","exposed_model","weathered_model","oxidised_model"], 
+    armor_assets: ["worn_base","worn_exposed","worn_weathered","worn_oxidised"],
+    armor_sound: "sound_key"}
+  }}
+  ```
+  `item_names` is a list of translation keys. `armor_assets` is only required if the asset is equippable. `armor_sound` is optional. Missing `item_names` or `item_models` will fail the oxidation. Check the github repository for examples
++ Added Gold and Netherite armor add a 25% chance of withering protection per piece
++ Added Tridents can be crafted with any stage of lightning rod oxidation
++ Added Chimney structure. A solidified pillar of magma that extends from the bottom of the world up to the bedrock ceiling. It generates in Basalt Deltas and changes its surrounding biomes with Metamorphic Caves, allowing the natural spawn of Blazes and Magma Cubes. It holds 8 blocks of Ancient Debris in its central chamber
++ Added Withered Grounds structure. This structure modifies the area it generates in and changes most blocks to blackstone, basalt, pale hanging moss and others. Nether Quartz Ore gets replaced by Coal. The confines of the structure contain the Withered Grounds biome
++ Added Metamorphic Caves Compasses. They can be found in cartographer chests in nether fortresses, and will point to the nearest chimney when held on the player's mainhand
++ Changed baby skulls to better match the head shape and textures of baby zombified mobs
++ Changed Fire Springs spawning conditions. They can now spawn in Basalt Deltas and some Incendium biomes, where blazes or magma cubes spawn. Added red sand, nether bricks variants and polished blackstone bricks variants as base blocks
++ Changed nether fortress bridges now cover less surface to avoid overlapping with other structures
++ Changed nether fortress monster spawns to be closer to vanilla, while still excluding zombified piglins
++ Changed Piglin Crevices are no longer part of the nether_complexes structure set. They will try to avoid overlapping with buildings of that set
++ Changed Piglin Crevices can now only generate in Nether Wastes and Crimson Forests
++ Changed projectiles deflected using Anciet Shields now remember the shield they were deflected by
++ Fixed infected horses would disappear instead of zombifying
++ Fixed Piglin Skeletons would drop bows with the crossbow item model
++ Fixed some baby skeletons were not holding small swords
++ Removed Nether Wart patches generating naturally on top of soul sand in Crimson Forests and Nether Wastes biomes
++ Removed SE's nether worldgen overrides. The pack is now compatible with nether worldgen mods and datapacks. Withered Grounds, Metamorphic Caves and Metamorphic Edges no longer generate as part of the biome distribution. Metamorphic Caves generate around Chimney structures. The Withered Grounds biome generates inside the Withered Grounds structure
+
 Survivor's Elegy v1.1.3 (01/11/2026)
 + Added CnK behaviour: Drinking Milk Bottles revoke 1 point of Warped Poisoning
 + Added function tags to add the possibility of command insertion using third-party datapacks. The added function tags are:

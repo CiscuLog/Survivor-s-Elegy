@@ -2,7 +2,15 @@
 # dev grounds
 execute at @s if entity @e[type=marker,tag=siscu.building_grounds,distance=..1000] run return 0
 
+function #siscu:worldgen/starters
+
 ## identifiers
+
+# nether biomes
+execute if entity @s[tag=siscu.withered_grounds] run return run function siscu:world/withered_grounds/load
+execute if entity @s[tag=siscu.chimney_base] at @s run return run function siscu:world/chimney/generation
+
+# cities
 execute if entity @s[tag=siscu.painting] run return run function siscu:world/paintings/summon
 execute if entity @s[tag=siscu.broth_cauldron] run return run function siscu:world/infected_city/broth_cauldron
 execute if entity @s[tag=siscu.mayor_lectern] at @s positioned ~ ~-1 ~ if loaded ~ ~ ~ run return run function siscu:world/infected_city/mayor_lectern/main

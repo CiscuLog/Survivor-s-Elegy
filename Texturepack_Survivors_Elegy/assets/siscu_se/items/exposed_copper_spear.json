@@ -1,0 +1,25 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+            "type": "model",
+            "model": "siscu_se:item/exposed_copper_spear"
+        },
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ]
+      }
+    ],
+    "fallback": {
+        "type": "model",
+        "model": "siscu_se:item/exposed_copper_spear_in_hand"
+	},
+    "property": "minecraft:display_context"
+  },
+  "swap_animation_scale": 1.95
+}

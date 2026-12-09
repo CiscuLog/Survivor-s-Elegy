@@ -1,0 +1,22 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/spawn_eggs/bogged_zombie", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/stray_zombie", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/infected_zombie", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/citizen_zombie", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/amethyst_zombie", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/dripstone_zombie", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/lush_zombie", "type": "unjank:loot" },
+
+    { "loot": "siscu:items/spawn_eggs/villager_skeleton", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/piglin_skeleton", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/baby_skeleton", "type": "unjank:loot" },
+
+    { "loot": "siscu:items/spawn_eggs/villager_wither_skeleton", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/piglin_wither_skeleton", "type": "unjank:loot" },
+    { "loot": "siscu:items/spawn_eggs/baby_wither_skeleton", "type": "unjank:loot" },
+    
+    { "loot": "siscu:items/spawn_eggs/fire_spring", "type": "unjank:loot" }
+  ]
+}

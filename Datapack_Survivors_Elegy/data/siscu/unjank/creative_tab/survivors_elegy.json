@@ -1,0 +1,16 @@
+{
+  "icon": {
+    "id": "minecraft:diamond",
+    "components": {"item_model":"siscu_se:enchanter_guide"}
+  },
+  "title": "Survivor's Elegy",
+  "items": [
+    "siscu:operator_utilities",
+    "siscu:tools",
+    "siscu:functional",
+    "siscu:food",
+    "siscu:combat",
+    "siscu:ingredients",
+    "siscu:spawn_eggs"
+  ]
+}

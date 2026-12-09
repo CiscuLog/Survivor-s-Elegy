@@ -1,0 +1,14 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/tools/pamphlet", "type": "unjank:loot" },
+    { "loot": "siscu:items/tools/potion_book", "type": "unjank:loot" },
+    { "loot": "siscu:items/tools/suspicious_stew_book", "type": "unjank:loot" },
+    { "loot": "siscu:items/tools/enchanter_book", "type": "unjank:loot"},
+    { "item": {"id":"minecraft:enchanted_book", "components": { "minecraft:item_name": { "translate": "item.siscu.bound_allay" }, "minecraft:lore": [ { "color": "gray", "italic": false, "translate": "text.siscu.bound_allay" }, { "color": "gray", "extra": [ { "keybind": "key.use" }, { "translate": "text.siscu.bound_allay2" } ], "italic": false, "translate": "text.siscu.click_keybind" }, "", { "color": "white", "italic": false, "translate": "text.siscu.tooltip", "font": "siscu_se:sprites" } ], "minecraft:stored_enchantments": { "minecraft:binding_curse": 1 }, "minecraft:custom_data": { "SE_data": { "id": "siscu:bound_allay" } }, "minecraft:repair_cost": 100, "minecraft:consumable": { "consume_seconds": 99999.0 } }},
+      "type": "unjank:item"},
+    { "loot": "siscu:items/tools/ladle", "type": "unjank:loot" },
+    { "loot": "siscu:items/tools/bee_counter", "type": "unjank:loot" },
+    { "loot": "siscu:items/tools/light_sensor", "type": "unjank:loot" }
+  ]
+}

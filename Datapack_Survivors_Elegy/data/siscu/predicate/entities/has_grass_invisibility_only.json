@@ -4,7 +4,8 @@
 	"predicate": {
 		"effects": {
 			"minecraft:invisibility": {
-				"duration": {"max":20} 
+				"duration": {"max":20},
+				"visible": false
 			}
 		}
 	}

@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "siscu:entities/piglin/baby_golden_swords"
+        }
+      ]
+    }
+  ],
+  "modifier": "siscu:entity/natural_enchantment_chance"
+}

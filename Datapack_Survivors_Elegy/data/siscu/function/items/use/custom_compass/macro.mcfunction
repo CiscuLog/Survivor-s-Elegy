@@ -1,0 +1,2 @@
+
+$item replace entity @s $(Slot) with compass[$(name_component)={translate:$(name)},lodestone_tracker={tracked:false,target:{dimension:"$(dimension)",pos:[$(x),20,$(z)]}},custom_data={SE_data:{id:"$(id)"}},lore=$(lore)] $(count)

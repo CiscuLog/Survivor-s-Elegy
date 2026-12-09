@@ -1,7 +1,6 @@
 
 advancement revoke @s only siscu:items/use/ancient_shield_block
 
-execute if predicate siscu:items/ancient_shield_offhand unless predicate siscu:items/ancient_shield_mainhand run data merge storage siscu:volatile {Slot:"weapon.offhand",Slot_raw:"equipment.offhand"}
-execute if predicate siscu:items/ancient_shield_mainhand run data merge storage siscu:volatile {Slot:"weapon.mainhand",Slot_raw:"SelectedItem"}
-
-execute at @s run return run function siscu:items/use/ancient_shield/add_charge
+data remove storage siscu:volatile data
+execute if predicate siscu:items/ancient_shield_mainhand run return run function siscu:items/use/ancient_shield/add_charge {Slot:"weapon.mainhand",Slot_raw:"SelectedItem"}
+execute if predicate siscu:items/ancient_shield_offhand run return run function siscu:items/use/ancient_shield/add_charge {Slot:"weapon.offhand",Slot_raw:"equipment.offhand"}

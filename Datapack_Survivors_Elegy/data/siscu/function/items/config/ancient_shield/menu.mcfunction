@@ -1,4 +1,4 @@
-execute unless score vibrations_max siscu.integer matches 0.. run function siscu:technical/load/load_first_time
+execute unless score vibrations_max siscu.integer matches 0.. run function siscu:technical/load/scoreboards
 
 tellraw @s [{"translate":"\n\n\n\n%====== Ancient Shield Config ======[","bold":true,"color":"aqua"},{"text":"Return","font":"siscu_se:superscript","bold":false,"color":"red","click_event":{"action":"run_command","command":"/function siscu:items/config/menu"},"hover_event":{"action":"show_text","value":{"text":"Return to menu"}}},{"text":"]","color":"aqua"}]
 

@@ -1,0 +1,15 @@
+{
+    "name": "siscu:withered_grounds/main",
+    "elements": [
+        {
+            "element": {
+                "element_type": "single_pool_element",
+                "location": "siscu:nether/withered_grounds/piece",
+                "processors": "siscu:withered_grounds",
+                "projection": "rigid"
+            },
+            "weight": 1
+        }
+    ],
+    "fallback": "siscu:withered_grounds/edge"
+}

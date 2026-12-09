@@ -7,6 +7,12 @@
     "gilded_blackstone",
     "magma_block",
     "netherrack",
-    "warped_nylium"
+    "warped_nylium",
+    "nether_bricks",
+    "cracked_nether_bricks",
+    "red_nether_bricks",
+    "polished_blackstone_bricks",
+    "cracked_polished_blackstone_bricks",
+    "red_sand"
   ]
 }

@@ -13,10 +13,12 @@ tag @s remove siscu.fisherman
 # Triggers
 scoreboard players enable @s siscu.spam_lectern_dismiss
 
+# Flags
+execute if score @s siscu.grass_stealth matches 1.. run scoreboard players set .someone_sneaks siscu.grass_stealth 1
+
 # functions
 function siscu:technical/clear_advancements
 schedule function siscu:entities/mirage_display/empty_effects 40t append
-schedule function siscu:blocks/sculk_plantoid/update/mantain_plantoid 60t append
 schedule function siscu:items/consume/ancient_tofu/decrease_boost 1s
 
 execute at @s run function siscu:systems/phasing/player_respawn

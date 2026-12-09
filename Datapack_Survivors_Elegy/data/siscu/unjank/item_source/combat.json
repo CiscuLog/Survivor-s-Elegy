@@ -1,0 +1,44 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/combat/battle_staff", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/battle_staff_bamboo", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_axe_1", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_axe_2", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_axe_3", "type": "unjank:loot" },
+
+    { "loot": "siscu:items/combat/piglin_brute_shield", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_1", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_2", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_3", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_4", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_5", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_6", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_7", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_8", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_9", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_10", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_11", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_crimson_12", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_warped_1", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_warped_2", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_warped_3", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/piglin_shield_warped_4", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/ancient_shield", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/ancient_shield_exposed", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/ancient_shield_weathered", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/ancient_shield_oxidised", "type": "unjank:loot" },
+
+    { "loot": "siscu:items/tools/top_hat", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/elegant_hat", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/elegant_suit", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/elegant_trousers", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/stray_chestplate", "type": "unjank:loot" },
+    
+    { "loot": "siscu:items/combat/chainmail_horse_armor", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/wax_horse_armor", "type": "unjank:loot" },
+    { "loot": "siscu:items/combat/wax_wolf_armor", "type": "unjank:loot" },
+
+    { "loot": "siscu:items/combat/phage_arrow", "type": "unjank:loot" }
+  ]
+}

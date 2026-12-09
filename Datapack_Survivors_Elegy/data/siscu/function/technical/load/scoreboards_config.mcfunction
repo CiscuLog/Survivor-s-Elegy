@@ -30,10 +30,11 @@ execute unless score custom_fishing siscu.integer matches 0.. store success stor
 # Shield Nerf
 execute unless score shield_nerf siscu.integer matches 0.. run scoreboard players set shield_nerf siscu.integer 1
 # Ancient Shield
-scoreboard players set vibrations_max siscu.integer 7
+scoreboard players set vibrations_max siscu.integer 5
 
 ## Entities
-# Enderman block list amount
+# Enderman block list config
+execute unless score enderman_block_pick_enabled siscu.integer matches 0.. run scoreboard players set enderman_block_pick_enabled siscu.integer 1
 scoreboard players set enderman_block siscu.integer 117
 # Creeper Fuse config
 execute unless score creeper_fuse siscu.integer matches 0.. run scoreboard players set creeper_fuse siscu.integer 1

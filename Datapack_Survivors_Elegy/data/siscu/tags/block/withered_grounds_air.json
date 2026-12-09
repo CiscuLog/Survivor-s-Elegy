@@ -1,0 +1,17 @@
+{
+    "values": [
+        "nether_sprouts",
+        "crimson_roots",
+        "warped_roots",
+        "warped_fungus",
+        "crimson_fungus",
+        "#small_flowers",
+        "#leaves",
+        "snow",
+        "short_grass",
+        "#siscu:grass_stealth_valid",
+        "leaf_litter",
+        "#crops",
+        "fern"
+    ]
+}

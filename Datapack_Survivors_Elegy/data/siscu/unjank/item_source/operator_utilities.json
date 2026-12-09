@@ -1,0 +1,7 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/operator_utilities/config", "type": "unjank:loot" }
+  ],
+  "operator": true
+}

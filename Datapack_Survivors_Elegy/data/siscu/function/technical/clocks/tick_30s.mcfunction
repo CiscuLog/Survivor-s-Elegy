@@ -1,7 +1,4 @@
 
-## Ambient Effects ##
-execute if entity @e[type=#siscu:fire_spring,tag=siscu.fire_spring] run function siscu:blocks/fire_spring/fire_spring_effects_schedule
-
 ## Rotting ##
 execute as @e[type=#siscu:rotting_mobs_any,tag=!siscu.rotting_protected,tag=!smithed.entity] if predicate siscu:utils/50_percent run function siscu:systems/rotting/increase_rot
 

@@ -7,6 +7,8 @@
     "drowned",
     "husk",
     "player",
-    "zombie"
+    "zombie_villager",
+    "zombie",
+    "zombified_piglin"
   ]
 }

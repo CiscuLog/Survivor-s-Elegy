@@ -1,0 +1,16 @@
+{
+  "parent": "nether/root",
+  "display": {
+    "title": {"translate": "advancements.siscu.minecraft.chimneys.title"},
+    "description": [{"translate": "advancements.siscu.minecraft.chimneys.description"},{"text":"\n"},{"translate": "text.siscu.tooltip","italic": false, "color": "white","font": "siscu_se:sprites"}],
+    "icon": {"id": "magma_block"},
+    "show_toast": true
+  },
+  "criteria": {
+    "structure": {
+      "trigger":"location","conditions": {"player": {"type": "location_check","predicate": {"structures": ["siscu:chimney"]}}}
+    },
+    "biome": {"trigger": "location","conditions": {"player": {"type": "location_check","predicate": {"biomes": ["siscu:metamorphic_caves"]}}}}
+  },
+  "requirements": [["structure","biome"]]
+}

@@ -1,0 +1,1 @@
+$item modify entity @s $(Slot) {type:"set_components",components:{"equippable": { "slot": "$(Slot_component)", "asset_id": "$(armor_asset)", "equip_sound": "$(armor_sound)" }}}

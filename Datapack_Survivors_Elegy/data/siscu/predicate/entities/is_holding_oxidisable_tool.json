@@ -1,0 +1,15 @@
+{
+    "type": "any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": { "slots": { "weapon.*": { "predicates": { "custom_data": {"SE_data":{"oxidisable":{}}}}}}}
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": { "slots": { "weapon.*": { "items": "#siscu:oxidisable_items" } } }
+        }
+    ]
+}

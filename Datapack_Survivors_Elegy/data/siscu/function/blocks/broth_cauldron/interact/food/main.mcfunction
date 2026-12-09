@@ -24,6 +24,9 @@ execute if score x siscu.volatile matches 1 store result score saturation siscu.
 # get food and saturation for addon items
 function #siscu:items/broth_cauldron/custom_food_values
 
+# return if there's no substance
+execute if score saturation siscu.broth_data matches 0 if score food siscu.broth_data matches 0 run return run function siscu:blocks/broth_cauldron/interact/interrupt
+
 # add values to broth
 scoreboard players operation broth_food siscu.broth_data += food siscu.broth_data
 scoreboard players operation broth_saturation siscu.broth_data += saturation siscu.broth_data

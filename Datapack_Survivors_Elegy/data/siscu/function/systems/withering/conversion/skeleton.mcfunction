@@ -12,6 +12,7 @@ data modify storage siscu:volatile data.data set from entity @s
 data remove storage siscu:volatile data.data.UUID
 
 function siscu:entities/generic/transformation with storage siscu:volatile data
+data remove storage siscu:volatile data
 
 playsound minecraft:entity.skeleton.converted_to_stray hostile @a ~ ~ ~
 particle minecraft:smoke ~ ~1.3 ~ 0 0.3 0 0.06 30

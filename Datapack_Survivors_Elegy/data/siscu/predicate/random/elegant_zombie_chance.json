@@ -4,31 +4,15 @@
         {
             "type": "all_of",
             "terms": [
-                {
-                    "type": "location_check",
-                    "predicate": {
-                        "position": {"y": {"max": 130}}
-                    }
-                },
-                {
-                    "type": "random_chance",
-                    "chance": 0.1
-                }
+                "siscu:utils/10_percent",
+                { "type": "location_check", "predicate": { "position": {"y": {"max": 130}} } }
             ]
         },
         {
             "type": "all_of",
             "terms": [
-                {
-                    "type": "location_check",
-                    "predicate": {
-                        "position": {"y": {"min": 150}}
-                    }
-                },
-                {
-                    "type": "random_chance",
-                    "chance": 0.5
-                }
+                "siscu:utils/50_percent",
+                { "type": "location_check", "predicate": { "position": {"y": {"min": 150}} } }
             ]
         }
     ]

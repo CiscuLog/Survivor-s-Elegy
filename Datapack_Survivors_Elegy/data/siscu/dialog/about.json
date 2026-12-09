@@ -22,14 +22,14 @@
           {"text":"Loaded Resourcepack Version: ","color":"gray"},
           {"translate":"pack.siscu.version","bold":true,"color":"green","fallback": "%s","with": [{"text": "-no pack loaded-","color": "red"}]},
           {"text": "\n\n"},
-          {"text": "v1.1.3\nBy Siscu","color": "gray"}
+          {"text": "v1.1.4\nBy Siscu","color": "gray"}
         ],
       "width": 300
     }
   ],
   "actions": [
     {
-      "label": [{"translate": "pack.siscu.loaded","fallback": "","with": [{"translate": "\u1000","font": "siscu_se:icons"}]},{"text": " Config Menu "}],
+      "label": [{"translate": "pack.siscu.loaded","fallback": "","with": [{"translate": "\u1000","font": "siscu_se:icons"}]},{"text": " Config "}],
       "tooltip": {"text": "Admin access only"},
       "action": {"type": "run_command","command": "/function siscu:config"}
     },

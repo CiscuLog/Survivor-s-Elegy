@@ -1,4 +1,6 @@
 
+execute if entity @s[tag=siscu.baby] run return run function siscu:entities/skeleton/variants/piglin_baby
+
 execute unless predicate siscu:entities/skeleton_is_riding run loot replace entity @s weapon loot siscu:entities/skeleton/piglin_skeleton_weapons
 
 loot replace entity @s weapon.offhand loot siscu:entities/piglin/piglin_shields

@@ -16,7 +16,7 @@
         "phage_arrow": {
             "trigger": "player_generates_container_loot",
             "conditions": {
-                "loot_tables": "#siscu:chests/mansion"
+                "loot_tables": "#siscu:chests/phage_arrow"
             }
         },
         "nether_fortress_farm": {

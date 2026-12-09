@@ -1,7 +1,8 @@
 {
+	"format_version": "26.3",
+	"credit": "Made by CiscuLog with Blockbench",
 	"parent": "siscu_se:item/baby_skull",
 	"textures": {
-		"0": "entity/skeleton/wither_skeleton",
-		"particle": "entity/skeleton/wither_skeleton"
+		"0": "siscu_se:item/skulls/baby_skull_withered"
 	}
 }

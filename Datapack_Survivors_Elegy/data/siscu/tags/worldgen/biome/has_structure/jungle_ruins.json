@@ -1,8 +1,7 @@
 {
   "replace": false,
   "values": [
-    "minecraft:jungle",
-    "minecraft:sparse_jungle",
-    "minecraft:bamboo_jungle"
+    "#has_structure/jungle_temple",
+    "#minecraft:is_jungle"
   ]
 }

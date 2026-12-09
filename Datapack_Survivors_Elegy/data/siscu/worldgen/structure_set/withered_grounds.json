@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "siscu:withered_grounds",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 14357620,
+    "separation": 8,
+    "spacing": 32,
+    "exclusion_zone": {
+      "other_set": "siscu:nether_structures",
+      "chunk_count": 4
+    }
+  }
+}

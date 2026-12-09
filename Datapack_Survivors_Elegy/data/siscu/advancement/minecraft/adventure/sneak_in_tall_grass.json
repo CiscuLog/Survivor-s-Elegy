@@ -25,7 +25,7 @@
 					{
 						"type": "minecraft:entity_scores",
 						"scores":{
-							"siscu.grass_stealth": {"min":40} 
+							"siscu.grass_stealth": {"min":28} 
 						},
 						"entity": "this"
 					},

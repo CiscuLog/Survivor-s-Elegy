@@ -1,1 +1,1 @@
-$summon painting ~ ~ ~ {facing:$(String),variant:"$(String2)"}
+$summon painting ~ ~ ~ {facing:$(facing),variant:"$(variant)"}

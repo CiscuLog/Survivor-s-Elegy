@@ -1,5 +1,5 @@
 {
-  "parent": "siscu:minecraft/nether/metamorphic_caves",
+  "parent": "siscu:minecraft/nether/chimneys",
   "display": {
     "icon": {
       "id": "minecraft:bone",

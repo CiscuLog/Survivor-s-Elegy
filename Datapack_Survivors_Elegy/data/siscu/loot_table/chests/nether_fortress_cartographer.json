@@ -41,7 +41,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:map",
-          "condition":{ "type": "minecraft:random_chance", "chance": 0.75 }
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "siscu:items/tools/chimney_compass_map_unset"
         }
       ]
     }

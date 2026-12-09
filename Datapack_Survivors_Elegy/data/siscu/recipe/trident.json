@@ -1,7 +1,7 @@
 {
 	"type":"smithing_transform",
 	"template":"minecraft:heart_of_the_sea",
-	"base":"minecraft:lightning_rod",
+	"base":"#lightning_rods",
 	"addition":"minecraft:copper_ingot",
 	"result":{"id":"minecraft:trident"}
 }

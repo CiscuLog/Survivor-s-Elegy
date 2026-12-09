@@ -1,0 +1,27 @@
+{
+	"parent": "siscu:items/root",
+    "rewards": {
+        "function": "siscu:items/use/custom_compass/hold"
+    },
+    "criteria": {
+        "1": {
+            "trigger": "tick",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "slots": {
+                            "weapon.*": {
+                                "items": "#clonable_maps",
+                                "predicates": {
+                                    "custom_data": { "SE_data": { "unset": true } }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

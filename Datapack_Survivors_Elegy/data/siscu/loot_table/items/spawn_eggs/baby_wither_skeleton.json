@@ -1,0 +1,24 @@
+{
+	"pools": [
+	{
+		"rolls": 1,
+		"entries": [
+		{
+			"type": "minecraft:item",
+			"name": "minecraft:wither_skeleton_spawn_egg",
+			"modifier": [
+			{
+				"type": "minecraft:set_components",
+				"components": {
+					"item_model":"siscu_se:baby_wither_skeleton",
+					"item_name":{"translate":"item.siscu.spawn_egg_baby_wither_skeleton"},
+					"entity_data":{"id":"wither_skeleton","Tags":["siscu.baby","siscu.process_entity_anyway"]}
+				}
+			},
+			"siscu:tooltip"
+			]
+		}
+		]
+	}
+	]
+}

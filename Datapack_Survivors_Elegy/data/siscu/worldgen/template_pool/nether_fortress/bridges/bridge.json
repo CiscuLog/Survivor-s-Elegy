@@ -1,6 +1,6 @@
 {
   "name": "siscu:nether_fortress/bridges/bridge",
-  "fallback": "minecraft:empty",
+  "fallback": "siscu:nether_fortress/bridges/terminator",
   "elements": [
     {
       "element": {

@@ -5,6 +5,7 @@ scoreboard objectives add siscu.volatile dummy {"text":"Volatile Data","color":"
 scoreboard objectives add siscu.integer dummy {"text":"Int","color":"gold"}
 scoreboard objectives add siscu.config dummy {"text":"Int","color":"gold"}
 scoreboard objectives add siscu.debug_panel dummy {"text":"Info","color":"gold"}
+scoreboard objectives add siscu.timers dummy {text:"Timers",color: "gold"}
 
 
 scoreboard objectives add siscu.sleep_time dummy {"text":"Sleep Time","color":"red"}

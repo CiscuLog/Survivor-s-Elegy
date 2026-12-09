@@ -3,61 +3,24 @@
 	"terms": [
 		{
 			"type": "inverted",
-			"term": {
-				"type": "location_check",
-				"offsetY": -1,
-				"predicate": {
-					"block": {
-						"blocks": [
-							"honeycomb_block"
-						]
-					}
-				}
-			}
+			"term": "siscu:locations/is_on_honeycomb_block"
 		},
 		{
 			"type": "any_of",
 			"terms": [
-				{
-					"type": "random_chance",
-					"chance": 0.005
-				},
+				"siscu:utils/0_5_percent",
 				{
 					"type": "all_of",
 					"terms": [
 						{
-							"type": "random_chance",
-							"chance": 0.015
-						},
-						{
 							"type": "any_of",
 							"terms": [
-								{
-									"type": "location_check",
-									"predicate": {
-										"block": {
-											"state": {
-												"waterlogged": "true"
-											}
-										}
-									}
-								},
-								{
-									"type": "location_check",
-									"predicate": {
-										"block": {
-											"blocks": [
-												"water"
-											]
-										}
-									}
-								},
-								{
-									"type": "weather_check",
-									"raining": true
-								}
+								{ "type": "location_check", "predicate": { "block": { "state": { "waterlogged": "true" } } } },
+								{ "type": "location_check", "predicate": { "block": { "blocks": [ "water" ] } } },
+								"siscu:world/is_raining"
 							]
-						}
+						},
+						{ "type": "random_chance", "chance": 0.015 }
 					]
 				}
 			]

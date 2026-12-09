@@ -6,8 +6,9 @@ tag @s add siscu.entity_checked
 execute if entity @s[tag=smithed.entity] run return 0
 
 # Incredible trial spawners fix that in no way can be exploited to circumvent other entity modifications
-execute if entity @s[type=#siscu:trial_spawnable] if predicate {type:"location_check",predicate:{structures:"#on_buried_trial_chambers_maps"}} run return 0
+execute if entity @s[type=#siscu:trial_spawnable,tag=!siscu.process_entity_anyway] if predicate {type:"location_check",predicate:{structures:"#on_buried_trial_chambers_maps"}} run return 0
 execute if entity @s[type=#siscu:trial_spawnable] if items entity @s armor.* *[trim] run return 0
+tag @s[tag=siscu.process_entity_anyway] remove siscu.process_entity_anyway
 
 # Differentiate
 execute as @s[type=blaze,tag=!siscu.blaze_checked] run return run function siscu:entities/blaze/randomiser
@@ -20,6 +21,7 @@ execute as @s[type=evoker,tag=!siscu.evoker_checked] run return run function sis
 execute as @s[type=hoglin,tag=!siscu.hoglin_checked] run return run function siscu:entities/hoglin/randomiser
 execute as @s[type=husk,tag=!siscu.husk_checked] run return run function siscu:entities/husk/randomiser
 execute as @s[type=iron_golem,tag=!siscu.golem_checked] run return run function siscu:entities/iron_golem/randomiser
+execute as @s[type=magma_cube,tag=!siscu.magma_cube_checked] run return run function siscu:entities/magma_cube/randomiser
 execute as @s[type=parched,tag=!siscu.parched_checked] run return run function siscu:entities/parched/main
 execute as @s[type=phantom,tag=!siscu.phantom_checked] run return run function siscu:entities/phantom/main
 execute as @s[type=piglin_brute,tag=!siscu.piglin_checked] run return run function siscu:entities/piglin/brute/randomiser

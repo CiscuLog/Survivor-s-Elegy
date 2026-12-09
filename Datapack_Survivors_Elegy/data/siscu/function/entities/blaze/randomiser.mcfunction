@@ -11,5 +11,4 @@ execute unless entity @s[tag=siscu.fire_spring] run return 0
 
 execute if block ~ ~-1 ~ #siscu:fire_spring_blocks run return run function siscu:blocks/fire_spring/summon_fire_spring
 execute positioned ~ ~ ~ run particle angry_villager
-tp @s ~ -64 ~
-kill @s
+function siscu:world/kill_dead

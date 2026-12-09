@@ -1,7 +1,5 @@
 
 ## Boats ##
-# Old boats (v1.1.0), remove soon
-execute as @e[type=item_display,tag=siscu.boat_flag,tag=!siscu.fixed] if predicate siscu:entities/is_riding_boat at @s run function siscu:entities/boat/kill_flag_old
 execute if entity @e[type=item_display,tag=siscu.boat_flag] run function siscu:entities/boat/flag_clock
 
 ## Struck Players ##

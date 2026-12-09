@@ -10,6 +10,7 @@
 			{
 				"type": "set_components",
 				"components": {
+					"item_name": {"translate":"item.siscu.weathered_ancient_shield"},
 					"item_model":"siscu_se:ancient_shield/base_weathered"
 				}
 			},

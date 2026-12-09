@@ -10,9 +10,6 @@ execute as @e[type=#siscu:lamp_holders,tag=!smithed.entity] run function siscu:s
 ## Desert Wells ##
 execute if entity @e[type=marker,tag=siscu.well_unused] run function siscu:world/desert_well/reward_schedule
 
-## Sculk Plantoids ##
-execute if entity @e[type=interaction,tag=siscu.sculk_plantoid] run function siscu:blocks/sculk_plantoid/update/clock
-
 ## alpha 0.9.3: mirage displays and Broth Textures ##
 schedule function siscu:entities/mirage_display/empty_effects 1t
 
