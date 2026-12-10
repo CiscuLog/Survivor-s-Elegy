@@ -1,8 +1,8 @@
 {
    "pack": {
-      "pack_format": 97,
+      "pack_format": 104,
       "min_format": 97,
-      "max_format": 97,
+      "max_format": 104,
       "description": "A texture Pack by CiscuLog"
    }
 }

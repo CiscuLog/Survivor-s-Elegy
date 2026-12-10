@@ -5,6 +5,8 @@
         "soul_torch",
         "soul_wall_torch",
         "copper_torch",
-        "copper_wall_torch"
+        "copper_wall_torch",
+        "redstone_torch",
+        "redstone_wall_torch"
     ]
 }

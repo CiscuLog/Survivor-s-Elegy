@@ -3,6 +3,6 @@
   "values": [
     "minecraft:zombie",
     "minecraft:husk",
-    { "id": "frostbite", "required": false }
+    "#siscu:frostbite"
   ]
 }

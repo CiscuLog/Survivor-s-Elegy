@@ -14,6 +14,7 @@
         "#skulls",
         "#slabs",
         "#stairs",
+        "#siscu:torches",
         "#trapdoors",
         "#walls",
         "#wool_carpets",
@@ -43,6 +44,9 @@
         "#banners",
         "#signs",
         "#all_hanging_signs",
-        "pale_hanging_moss"
+        "pale_hanging_moss",
+        "pointed_dripstone",
+        {"id": "icicle","required": false},
+        {"id": "ice_crystal","required": false}
     ]
 }

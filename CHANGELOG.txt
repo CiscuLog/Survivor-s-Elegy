@@ -1,5 +1,17 @@
 
-Compatible Minecraft versions: 26.3
+Compatible Minecraft versions: 26.3 to 26.4
+
+Survivor's Elegy v1.1.5 (10/12/2026)
++ Updated to 26.4. The datapack is still compatible with 26.3
++ Added entities that convert when drowning will display bubble particles on conversion
++ Added freezing system for more consistent zombie and husk freezing conversions
++ Added Frostbites rot into Skeletons
++ Added gear in item frames can oxidise unless the frame is placed on a honeycomb block
++ Added Skeletons cannot convert to strays when freezing anymore
++ Changed armor withering protection from 25% a piece to 20%, for a max of 80% withering reduction. The same 80% reduction applies to gear on the body slot (horse armor and nautilus armor). Players are no longer immune to withering when fully geared up
++ Changed copper gear oxidation is twice as fast
++ Fixed newly drowned entities could immediately rot
++ Fixed custom loot wasn't being inserted in chests
 
 Survivor's Elegy v1.1.4 (09/12/2026)
 + Added Ancient Shields can passively oxidise like any other copper gear item

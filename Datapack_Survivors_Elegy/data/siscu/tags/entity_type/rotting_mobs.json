@@ -4,6 +4,6 @@
     "zombie",
     "drowned",
     "zombified_piglin",
-    {"id": "frostbite","required": false}
+    "#siscu:frostbite"
   ]
 }

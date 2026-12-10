@@ -18,14 +18,8 @@
             "conditions": {
                 "loot_tables": "#siscu:chests/phage_arrow"
             }
-        },
-        "nether_fortress_farm": {
-            "trigger": "player_generates_container_loot",
-            "conditions": {
-                "loot_tables": "siscu:chests/nether_fortress_farm"
-            }
         }
     },
-    "requirements": [["pillager_outpost","stronghold_library","phage_arrow","nether_fortress_farm"]],
+    "requirements": [["pillager_outpost","stronghold_library","phage_arrow"]],
     "rewards": {"function": "siscu:blocks/loot_blocks/main"}
 }

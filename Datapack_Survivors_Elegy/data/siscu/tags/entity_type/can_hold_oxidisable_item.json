@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#siscu:can_wear_armor",
+    "#siscu:item_frames"
+  ]
+}

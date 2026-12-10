@@ -2,6 +2,7 @@
     "type": "any_of",
     "terms": [ 
         "siscu:entities/is_holding_oxidisable_tool",
-        "siscu:entities/is_wearing_oxidisable_armor"
+        "siscu:entities/is_wearing_oxidisable_armor",
+        "siscu:entities/item_frame/oxidisable_item"
     ]
 }

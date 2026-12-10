@@ -15,7 +15,7 @@
 		  {
 			"type": "set_components",
 			"components": {
-				"equippable": {"slot": "saddle","equip_sound": "intentionally_empty"}
+				"equippable": {"slot": "saddle"}
 			}
 		  }
 		  ]

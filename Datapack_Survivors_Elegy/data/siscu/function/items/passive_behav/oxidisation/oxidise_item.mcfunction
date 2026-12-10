@@ -25,7 +25,6 @@ $execute if items entity @s $(Slot) *[equippable,custom_data~{SE_data:{oxidisabl
 
 # Change Oxidation value
 function siscu:items/passive_behav/oxidisation/item_modifier/oxidisation with storage siscu:volatile data
-# Item models method (since 1.1.4)
 function siscu:items/passive_behav/oxidisation/set_item_model with storage siscu:volatile data
 function siscu:items/passive_behav/oxidisation/set_item_name with storage siscu:volatile data
 
@@ -33,6 +32,7 @@ function siscu:items/passive_behav/oxidisation/set_item_name with storage siscu:
 # Return if it cannot be worn
 $execute unless items entity @s $(Slot) *[equippable] run return 0
 $execute if items entity @s $(Slot) *[blocks_attacks] run return 0
+$execute unless data entity @s $(Slot_raw).components."minecraft:custom_data".SE_data.oxidisable.armor_assets[3] run return 0
 # Update minecraft:equippable component
 data merge storage siscu:volatile {data:{Slot_component:"head",armor_asset:"copper",armor_sound:"item.armor.equip_generic"}}
 function siscu:items/passive_behav/oxidisation/item_slots with storage siscu:volatile data

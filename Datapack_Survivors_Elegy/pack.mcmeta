@@ -1,8 +1,8 @@
 {
   "pack": {
-    "pack_format": 121,
+    "pack_format": 127,
     "min_format": 121,
-    "max_format": 121,
+    "max_format": 127,
     "description": "By Siscu\n§a[Vanilla]"
   }
 }

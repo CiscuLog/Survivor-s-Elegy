@@ -8,7 +8,7 @@
 		{
 			"type": "any_of",
 			"terms": [
-				"siscu:utils/0_5_percent",
+				"siscu:utils/1_percent",
 				{
 					"type": "all_of",
 					"terms": [

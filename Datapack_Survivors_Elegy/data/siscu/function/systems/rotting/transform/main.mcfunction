@@ -1,6 +1,6 @@
 
 ## Set Rotting Stage ##
-execute if score @s siscu.rotting_mob < rotting_timer_limit siscu.integer run return 0
+execute unless score @s siscu.rotting_mob >= rotting_timer_limit siscu.integer run return 0
 execute as @s if predicate siscu:utils/75_percent run return 0
 
 ## Entity Behav ##
@@ -43,6 +43,6 @@ function siscu:systems/rotting/big_particles
 data modify storage siscu:volatile data.data set from entity @s
 data remove storage siscu:volatile data.data.UUID
 
-function siscu:entities/generic/transformation with storage siscu:volatile data
+function siscu:entities/generic/transformation/main with storage siscu:volatile data
 data remove storage siscu:volatile data
 function siscu:world/kill_dead
