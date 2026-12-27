@@ -1,5 +1,5 @@
-#create scoreboards
-execute unless data storage siscu:world {PackVersion:"v1.1.5"} run function siscu:technical/load/load_first_time
+# world initialisation
+function siscu:technical/load/load_first_time {pack_version:"v1.1.6"}
 
 #delete schedules
 function siscu:technical/clear_schedules

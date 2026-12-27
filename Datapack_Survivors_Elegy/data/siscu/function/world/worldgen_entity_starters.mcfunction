@@ -22,5 +22,3 @@ execute if entity @s[tag=siscu.museum_pearl] at @s positioned ^1 ^-1 ^ if loaded
 execute if entity @s[tag=siscu.crevice_food] at @s positioned ^1 ^-1 ^ if loaded ~ ~ ~ run return run function siscu:world/piglin/food_frame
 execute if entity @s[tag=siscu.piglin_painting] at @s run function siscu:world/piglin/painting
 execute if entity @s[tag=siscu.piglin_banner] at @s run return run function siscu:world/piglin/banner
-# corpses
-execute if entity @s[tag=siscu.player_corpse] at @s align xyz positioned ~0.5 ~0 ~0.5 if loaded ~ ~ ~ run return run function siscu:entities/player_corpse/summon/main

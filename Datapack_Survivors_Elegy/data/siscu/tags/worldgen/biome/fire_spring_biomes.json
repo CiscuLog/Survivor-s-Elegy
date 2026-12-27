@@ -1,8 +1,6 @@
 {
     "values": [
         "minecraft:basalt_deltas",
-        "minecraft:crimson_forest",
-        "minecraft:nether_wastes",
         "siscu:metamorphic_caves",
         "siscu:metamorphic_edges",
         {"id": "incendium:ash_barrens","required": false},

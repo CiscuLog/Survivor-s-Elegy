@@ -13,7 +13,7 @@ execute if entity @s[type=husk] run playsound minecraft:entity.husk.converted_to
 execute if entity @s[type=drowned] run playsound minecraft:entity.drowned.converted_to_zombie hostile @a
 execute if entity @s[type=!husk,type=!drowned] run playsound minecraft:entity.zombie.converted_to_frostbite hostile @a
 
-execute anchored eyes run particle freezing ~ ~-1 ~ 0.3 0.7 0.3 0 10
+execute anchored eyes run particle freezing ~ ~1 ~ 0.3 0.7 0.3 0 10
 
 function siscu:entities/generic/transformation/main with storage siscu:volatile data
 data remove storage siscu:volatile data

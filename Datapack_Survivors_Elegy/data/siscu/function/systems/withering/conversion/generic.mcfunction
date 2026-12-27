@@ -9,7 +9,7 @@ scoreboard players reset @s siscu.withering
 # Set entity data
 data merge entity @s {variant:"siscu:withered_skeleton"}
 data merge entity @s {DeathLootTable:"siscu:entities/phage_passive_mob"}
-execute if predicate siscu:utils/is_baby run function siscu:entities/generic/stall_baby_growth
+execute if predicate siscu:utils/is_baby run function siscu:entities/generic/stall_growth/stall_baby_growth
 execute unless predicate siscu:utils/is_baby run data merge entity @s {Age:24000}
 
 # Effects

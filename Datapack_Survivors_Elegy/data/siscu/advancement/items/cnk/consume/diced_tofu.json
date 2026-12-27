@@ -1,0 +1,16 @@
+{
+	"parent": "siscu:items/root",
+	"criteria": {
+		"Staff": {
+			"trigger":"minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"predicates": {"custom_data": {"SE_data":{"id":"siscu:diced_tofu"}}}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "siscu:addons/cnk/items/consume/diced_tofu"
+	}
+}

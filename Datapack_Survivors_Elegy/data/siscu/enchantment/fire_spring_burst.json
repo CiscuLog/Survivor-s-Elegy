@@ -1,0 +1,50 @@
+{
+    "supported_items": [
+        "amethyst_shard"
+    ],
+    "anvil_cost": 1,
+    "description": [
+        {"translate": "enchantment.siscu.dazzling"},
+        {"translate": "enchantment.siscu.technical_enchantment","font": "siscu_se:superscript","fallback": ": ⚠ Unattainable in survival.\n Contact the dev if you see this ⚠"}
+    ],
+    "max_cost": {
+        "base": 12,
+        "per_level_above_first": 11
+    },
+    "min_cost": {
+        "base": 1,
+        "per_level_above_first": 11
+    },
+    "max_level": 1,
+    "slots": [
+        "any"
+    ],
+    "weight": 1,
+    "effects": {
+      "tick": [
+        {
+          "effect": {
+            "type": "all_of",
+            "effects": [
+              {
+                "type": "explode",
+                "damage_type": "siscu:fire_burst",
+                "block_interaction": "mob",
+                "radius": 2,
+                "create_fire": true,
+                "attribute_to_user": false
+              },
+              {
+                "type": "run_function",
+                "function": "siscu:enchantment/fire_spring_burst/main"
+              }
+            ]
+          },
+          "requirements": {
+            "type": "inverted",
+            "term": {"type": "entity_properties","entity": "this","predicate": {"entity_type": "player"}}
+          }
+        }
+      ]
+    }
+}

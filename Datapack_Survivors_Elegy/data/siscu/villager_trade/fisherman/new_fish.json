@@ -1,0 +1,21 @@
+{
+  "wants": {
+    "id": "emerald",
+    "count": {"type": "uniform","min": 5, "max": 10}
+  },
+  "gives": {
+    "id": "cod",
+    "components": {
+      "item_name":{"translate":"item.siscu.fish"},
+      "item_model": "siscu_se:fish",
+      "custom_data": {
+        "SE_data": {
+          "id": "siscu:fish"
+        }
+      }
+    }
+  },
+  "max_uses": 3,
+  "reputation_discount": 0.2,
+  "xp": 30
+}

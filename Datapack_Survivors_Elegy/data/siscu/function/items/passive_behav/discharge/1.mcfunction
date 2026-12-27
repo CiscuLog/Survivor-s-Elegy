@@ -1,1 +1,0 @@
-function siscu:items/passive_behav/discharge/main_macro {DischargeAmount:1}

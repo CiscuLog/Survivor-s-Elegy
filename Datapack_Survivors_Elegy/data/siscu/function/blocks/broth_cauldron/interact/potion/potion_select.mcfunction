@@ -72,4 +72,7 @@ execute if items entity @s weapon.mainhand potion[potion_contents={potion:"weavi
 
 execute if items entity @s weapon.mainhand potion[potion_contents={potion:"wind_charged"}] run return run data merge storage siscu:volatile {effect:{id:"minecraft:wind_charged"}}
 
+execute if items entity @s weapon.mainhand potion[potion_contents={potion:"freezing"}] run return run data merge storage siscu:volatile {effect:{id:"minecraft:freezing"}}
+execute if items entity @s weapon.mainhand potion[potion_contents={potion:"long_freezing"}] run return run data merge storage siscu:volatile {effect:{id:"minecraft:freezing"}}
+
 return fail

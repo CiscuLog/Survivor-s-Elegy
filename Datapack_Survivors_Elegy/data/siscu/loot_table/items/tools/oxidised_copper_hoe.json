@@ -11,7 +11,7 @@
                             "type": "minecraft:set_components",
                             "components": {
                                 "minecraft:item_name": {"translate":"item.siscu.oxidised_copper_hoe"},
-                                "minecraft:custom_model_data": {"floats": [3]}
+                                "item_model": "siscu_se:oxidised_copper_hoe"
                             }
                         },
                         {

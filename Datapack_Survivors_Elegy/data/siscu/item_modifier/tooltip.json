@@ -1,5 +1,10 @@
 {
   "type": "set_lore",
   "mode": "append",
-  "lore": [{"text": ""},{"translate": "text.siscu.tooltip","italic": false, "color": "white","font": "siscu_se:sprites"}]
+  "lore": [{"text": ""},{"translate": "text.siscu.tooltip","italic": false, "color": "white","font": "siscu_se:sprites"}],
+  "condition": {
+    "type": "int_value_check",
+    "value": {"type": "storage","storage": "siscu:world","path": "active_tooltips"},
+    "test": 1
+  }
 }

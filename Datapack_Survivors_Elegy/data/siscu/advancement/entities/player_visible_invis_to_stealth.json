@@ -8,5 +8,5 @@
             }
         }
     },
-    "rewards": {"function": "siscu:entities/player/grass_stealth/visible_invis_to_stealth"}
+    "rewards": {"function": "siscu:player/grass_stealth/visible_invis_to_stealth"}
 }

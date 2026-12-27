@@ -1,0 +1,14 @@
+{
+  "parent": "siscu:items/root",
+  "criteria": {
+    "drink": {
+      "trigger": "consume_item",
+      "conditions": {
+        "item": {
+          "predicates": {"custom_data": {"SE_data":{"id":"siscu:warped_gall_wine"}}}
+        }
+      }
+    }
+  },
+  "rewards": {"function": "siscu:addons/cnk/drinks/warped_gall_wine/effect/main"}
+}

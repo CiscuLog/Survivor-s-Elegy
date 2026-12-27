@@ -10,6 +10,7 @@
     "forest",
     "plains",
     "#is_taiga",
-    "windswept_hills"
+    "windswept_hills",
+    {"id": "ice_caves","required": false}
   ]
 }

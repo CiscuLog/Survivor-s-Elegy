@@ -29,7 +29,8 @@
               {
                 "type": "minecraft:set_components",
                 "components": {
-                  "item_name": {"italic":false,"translate":"item.siscu.pillager_outpost_map","font":"minecraft:illageralt"}
+                  "item_name": {"italic":false,"translate":"item.siscu.pillager_outpost_map","font":"minecraft:illageralt"},
+                  "item_model": "siscu_se:citadel_map"
                 }
               },
         			"siscu:tooltip"

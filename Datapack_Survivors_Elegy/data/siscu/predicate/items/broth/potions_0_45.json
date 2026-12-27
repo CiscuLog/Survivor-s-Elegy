@@ -9,7 +9,7 @@
                     "weapon.mainhand": {
                         "items": ["potion"],
                         "predicates": {
-                            "potion_contents": {"potions": ["regeneration","poison"]}
+                            "potion_contents": {"potions": ["regeneration","poison","freezing"]}
                         }
                     }
                 }

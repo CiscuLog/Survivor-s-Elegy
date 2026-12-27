@@ -1,0 +1,6 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/food/cnk/dino_meal", "type": "unjank:loot" }
+  ]
+}

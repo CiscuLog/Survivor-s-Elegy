@@ -1,0 +1,1 @@
+data merge entity @s[predicate=siscu:utils/is_baby] {AgeLocked:true,Age:-24000}

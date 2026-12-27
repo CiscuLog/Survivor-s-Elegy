@@ -1,0 +1,42 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:max_stack_size": 1,
+                "minecraft:item_name": {"translate":"item.siscu.warped_gall_wine"},
+                "minecraft:item_model": "siscu_se:warped_gall_wine",
+                "!minecraft:food": {},
+                "minecraft:consumable": {
+                  "animation":"drink",
+                  "sound":"minecraft:entity.generic.drink",
+                  "has_consume_particles":false
+                },
+                "minecraft:use_remainder": {"id":"minecraft:glass_bottle","count":1},
+                "minecraft:custom_data": {
+                  "SE_data":{"id":"siscu:warped_gall_wine"},
+                  "cnk":{"ingredient":{"type":"warped_gall_wine"},"wine":{"time":0,"color":3240812}},
+                  "smithed":{"ignore":{"functionality":true,"crafting":true}}
+                },
+                "minecraft:lore": [
+									{"translate": "text.siscu.when_consumed","color": "dark_purple","italic": false},
+									[{"translate": "text.siscu.warped_gall","color": "dark_green","italic": false},{"text": " *"}],
+									[{"translate": "text.siscu.warped_gall2","color": "red","italic": false},{"text": " *"}],
+									{"translate": "text.siscu.warped_gall_wine_aging","color": "gray","italic": false}
+								]
+              }
+            },
+            "siscu:tooltip"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "cnk:visible/dino_nugget",
+  "display": {
+    "icon": {"id": "cookie","components": {"item_model": "siscu_se:dino_meal"}},
+    "title": {"translate": "advancements.siscu.cnk.dino_meal.title","fallback": "Giant Appetite"},
+    "description": [{"translate": "advancements.siscu.cnk.dino_meal.description","fallback": "Acquire double your health with a Dinosaur Feast"},{"text":"\n\n"},{"translate": "text.siscu.tooltip","italic": false, "color": "white","font": "siscu_se:sprites"}],
+    "frame": "challenge"
+  },
+  "criteria": {"consume":{"trigger": "consume_item","conditions": {"item": {"predicates": {"custom_data": {"SE_data":{"id":"siscu:dino_meal"}}}}}}}
+}

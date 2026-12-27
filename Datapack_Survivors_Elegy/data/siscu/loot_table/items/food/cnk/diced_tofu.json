@@ -1,0 +1,37 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:poisonous_potato",
+					"modifier": [
+						{
+							"type": "minecraft:set_components",
+							"components": {
+								"item_name": {"translate":"item.siscu.diced_tofu"},
+								"item_model": "siscu_se:diced_tofu",
+								"custom_data": {
+									"SE_data": {
+										"id": "siscu:diced_tofu",
+										"SnifferMeat": 1
+									}
+								},
+								"food": {
+									"nutrition": 3,
+									"saturation": 3
+								},
+                "minecraft:consumable": {},
+								"minecraft:lore": [
+									{"translate":"text.siscu.diced_tofu","color":"blue","italic":false}
+								]
+							}
+						},
+						"siscu:tooltip"
+					]
+				}
+			]
+		}
+	]
+}

@@ -7,6 +7,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/player/join_first_time"
+		"function": "siscu:player/join_first_time"
 	}
 }

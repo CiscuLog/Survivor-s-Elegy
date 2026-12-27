@@ -1,0 +1,1 @@
+function siscu:items/passive_behav/charge/discharge/main {DischargeAmount:1}

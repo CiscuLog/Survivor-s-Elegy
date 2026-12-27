@@ -1,0 +1,16 @@
+{
+	"parent": "siscu:items/root",
+	"criteria": {
+		"Staff": {
+			"trigger":"minecraft:consume_item",
+			"conditions": {
+				"item": {
+					"predicates": {"custom_data": {"SE_data":{"id":"siscu:dino_meal"}}}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "siscu:addons/cnk/items/consume/dino_meal"
+	}
+}

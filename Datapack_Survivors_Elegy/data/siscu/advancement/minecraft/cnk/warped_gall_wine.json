@@ -1,0 +1,10 @@
+{
+  "parent": "cnk:visible/basin",
+  "display": {
+    "icon": {"id": "cookie","components": {"item_model": "siscu_se:warped_gall_wine"}},
+    "title": {"translate": "advancements.siscu.cnk.warped_gall_wine.title","fallback": "Iron Gut"},
+    "description": [{"translate": "advancements.siscu.cnk.warped_gall_wine.description","fallback": "Drink a Gall Wine that has been aged for 10 years"},{"text":"\n\n"},{"translate": "text.siscu.tooltip","italic": false, "color": "white","font": "siscu_se:sprites"}],
+    "frame": "goal"
+  },
+  "criteria": {"0":{"trigger": "impossible"}}
+}

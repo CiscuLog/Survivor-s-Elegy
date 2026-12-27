@@ -7,7 +7,7 @@ data modify entity @s data.variant set from entity @s variant
 data merge entity @s {variant:"siscu:zombified"}
 data merge entity @s {DeathLootTable:"siscu:entities/phage_passive_mob"}
 function siscu:systems/rotting/assign_initial_rot
-function siscu:entities/generic/stall_growth
+function siscu:entities/generic/stall_growth/main
 
 execute if predicate siscu:entities/has_wax_armor run function siscu:systems/phage/zombification/zombify/wax_armor
 

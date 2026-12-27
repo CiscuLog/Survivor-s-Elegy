@@ -1,0 +1,28 @@
+{
+  "parent": "cnk:cookbook/root",
+  "criteria": {
+    "1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {"minecraft:custom_data": {"SE_data": {"id": "siscu:ancient_tofu"}}}
+          }
+        ]
+      }
+    },
+    "2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {"minecraft:custom_data": {"cnk": {"ingredient": {"type":"dino_nugget"}}}}
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "siscu:addons/cnk/cookbook/grant/dino_meal"
+  }
+}

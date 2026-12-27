@@ -1,0 +1,18 @@
+{
+  "parent": "cnk:cookbook/root",
+  "criteria": {
+    "oil": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {"minecraft:custom_data": {"SE_data": {"id": "siscu:ancient_tofu"}}}
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "siscu:addons/cnk/cookbook/grant/diced_tofu"
+  }
+}

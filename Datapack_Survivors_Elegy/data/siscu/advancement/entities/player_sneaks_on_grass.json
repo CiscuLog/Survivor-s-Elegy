@@ -19,6 +19,6 @@
 	  }
 	},
 	"rewards": {
-		"function": "siscu:entities/player/grass_stealth/advancement"
+		"function": "siscu:player/grass_stealth/advancement"
 	}
 }

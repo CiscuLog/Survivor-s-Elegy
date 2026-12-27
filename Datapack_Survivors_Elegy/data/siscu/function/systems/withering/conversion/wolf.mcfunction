@@ -13,7 +13,7 @@ function siscu:entities/wolf/curing_legacy/remove_from_list with storage siscu:v
 # Set entity data
 data merge entity @s {variant:"siscu:withered_skeleton"}
 data merge entity @s {DeathLootTable:"siscu:entities/special_wolf"}
-execute if predicate siscu:utils/is_baby run function siscu:entities/generic/stall_baby_growth
+execute if predicate siscu:utils/is_baby run function siscu:entities/generic/stall_growth/stall_baby_growth
 execute unless predicate siscu:utils/is_baby run data merge entity @s {Age:24000}
 
 # Effects

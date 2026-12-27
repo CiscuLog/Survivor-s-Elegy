@@ -13,6 +13,6 @@
 		}
     },
 	"rewards": {
-		"function": "siscu:entities/player/join_back"
+		"function": "siscu:player/join_back"
 	}
 }

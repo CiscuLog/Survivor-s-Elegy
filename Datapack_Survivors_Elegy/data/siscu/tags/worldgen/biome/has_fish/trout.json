@@ -15,6 +15,7 @@
     "snowy_plains",
     "sunflower_plains",
     "ice_spikes",
-    "lush_caves"
+    "lush_caves",
+    {"id": "ice_caves","required": false}
   ]
 }

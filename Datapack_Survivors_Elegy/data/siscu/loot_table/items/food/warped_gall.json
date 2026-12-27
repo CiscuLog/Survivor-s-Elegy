@@ -24,7 +24,6 @@
 								},
 								"rarity": "rare",
 								"lore": [
-									{"text": ""},
 									{"translate": "text.siscu.when_consumed","color": "dark_purple","italic": false},
 									{"translate": "text.siscu.warped_gall","color": "dark_green","italic": false},
 									{"translate": "text.siscu.warped_gall2","color": "red","italic": false}

@@ -20,6 +20,6 @@
     ]
   ],
   "rewards": {
-    "function": "siscu:entities/player/kill_mob/kill_dragon"
+    "function": "siscu:player/kill_mob/kill_dragon"
   }
 }

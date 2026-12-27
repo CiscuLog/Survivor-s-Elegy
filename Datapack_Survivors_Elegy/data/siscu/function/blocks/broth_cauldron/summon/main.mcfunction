@@ -18,7 +18,7 @@ execute align xyz positioned ~ ~0.2 ~ as @n[type=interaction,tag=siscu.broth_cau
 # Data Initialisation
 execute align xyz positioned ~ ~0.2 ~ as @n[type=interaction,tag=siscu.broth_cauldron] at @s run function siscu:blocks/broth_cauldron/update/check
 execute align xyz positioned ~ ~0.2 ~ run scoreboard players set @n[type=interaction,tag=siscu.broth_cauldron] siscu.broth_temperature 0
-execute align xyz positioned ~ ~0.2 ~ as @n[type=interaction,tag=siscu.broth_cauldron] at @s run function siscu:blocks/broth_cauldron/temperature/check
+execute align xyz positioned ~ ~0.2 ~ as @n[type=interaction,tag=siscu.broth_cauldron] at @s run function siscu:blocks/broth_cauldron/tick_1s
 
 # Playsound
 playsound siscu_se:item.ladle.place block @a

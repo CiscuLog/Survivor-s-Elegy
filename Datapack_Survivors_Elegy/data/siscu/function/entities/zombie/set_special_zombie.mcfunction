@@ -26,6 +26,7 @@ execute as @s[tag=siscu.infected_zombie] run return run tag @s add siscu.unequip
 execute as @s[tag=siscu.citizen_zombie] run return run tag @s add siscu.unequipped
 ### stray ###
 execute if biome ~ ~ ~ #siscu:stray_biomes if predicate siscu:locations/check_surface if predicate siscu:utils/80_percent unless predicate siscu:locations/check_infected_city run tag @s add siscu.stray_zombie
+execute if biome ~ ~ ~ #siscu:stray_biomes unless predicate siscu:locations/check_surface if predicate siscu:utils/10_percent run tag @s add siscu.stray_zombie
 execute as @s[tag=siscu.stray_zombie] run return run tag @s add siscu.unequipped
 ### bogged ###
 execute if biome ~ ~ ~ #siscu:is_swamp if predicate siscu:locations/check_surface if predicate siscu:utils/40_percent run tag @s add siscu.bogged_zombie

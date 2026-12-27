@@ -1,7 +1,7 @@
 {	
 
 	"pack.siscu": "Survivor's Elegy",
-	"pack.siscu.version": "1.1.5",
+	"pack.siscu.version": "1.1.6",
 	"pack.siscu.loaded": "%s",
 	
 	"advancements.siscu.description_1": "A song to the memories that have been lost",
@@ -40,7 +40,7 @@
 	"advancements.siscu.minecraft.max_hp.title": "Resilience",
 	"advancements.siscu.minecraft.chimneys.description":"Blazing pillars of cooled magma",
 	"advancements.siscu.minecraft.chimneys.title":"Chimneys",
-	"advancements.siscu.minecraft.mirage_bottle_on_mirage.description": "Put a Mirage on a Bottle on a Mirage Display",
+	"advancements.siscu.minecraft.mirage_bottle_on_mirage.description": "Put a Mirage in a Bottle on a Mirage Display",
 	"advancements.siscu.minecraft.mirage_bottle_on_mirage.title": "Mirage",
 	"advancements.siscu.minecraft.place_bee_counter.description": "Place a Bee Counter in an Item Frame",
 	"advancements.siscu.minecraft.place_bee_counter.title": "Curious Bee",
@@ -241,7 +241,7 @@
 	"item.siscu.ladle": "Ladle",
 	"item.siscu.light_sensor": "Light Sensor",
 	"item.siscu.mayor_note": "Mayor's Note",
-	"item.siscu.mirage_bottle": "Mirage on a Bottle",
+	"item.siscu.mirage_bottle": "Mirage in a Bottle",
 	"item.siscu.netherite_horse_armor": "Netherite Horse Armor",
 	"item.siscu.oxidised_copper_axe": "Oxidised Copper Axe",
 	"item.siscu.oxidised_copper_boots": "Oxidised Copper Boots",
@@ -358,11 +358,10 @@
 	"text.siscu.click_keybind": "Press ",
 	"text.siscu.click_to_wear1": "Press ",
 	"text.siscu.click_to_wear2": " to wear",
-	"text.siscu.config": " to open the menu",
-	"text.siscu.config1": "If it doesn't work, type on chat: /function siscu:config",
-	"text.siscu.config2_1": "\u26A0 This is an administrator level item",
-	"text.siscu.config2_2": "and should be used responsibly",
-	"text.siscu.config2_3": "⚠ Cheats must be enabled ⚠",
+	"text.siscu.config": " to open the menu. If it doesn't work, type on chat: ",
+	"text.siscu.config1": "/function siscu:config",
+	"text.siscu.config2_1": "\u26A0 This is an administrator level item and should be used responsibly",
+	"text.siscu.config2_2": "⚠ Cheats must be enabled",
 	"text.siscu.enchanter_guide_author1": "By ",
 	"text.siscu.enchanter_guide_author2": "the Sage",
 	"text.siscu.enchantment_reroll_1": " to reroll the enchantment",
@@ -391,9 +390,8 @@
 	"text.siscu.patrol_compass1": "Keep at all times",
 	"text.siscu.patrol_map1": "",
 	"text.siscu.patrol_map2": " patrol's outpost",
-	"text.siscu.phage_1": "Strong Phage (01:00)",
-	"text.siscu.phage_2": "When applied:",
-	"text.siscu.phage_3": "60 seconds until zombification",
+	"text.siscu.phage_1": "When applied:",
+	"text.siscu.phage_2": "60 seconds until zombification",
 	"text.siscu.pillager_outpost_map": "",
 	"text.siscu.place_bee": "Next to bees",
 	"text.siscu.place_cauldron": "Put in a cauldron",
@@ -431,6 +429,33 @@
 
 	"actionbar.siscu.enchantment_reroll": "Rerolled with level ",
 	
-	"chat.siscu.system_notification":"<Notification> "
+	"chat.siscu.system_notification":"<Notification> ",
+	
+
+	"cnk.pack.siscu": "Survivor's Elegy",
+	"book.cnk.pack.siscu": "\u2000",
+	"advancements.siscu.cnk.warped_gall_wine.title": "Iron Gut",
+	"advancements.siscu.cnk.warped_gall_wine.description": "Drink a Warped Gall Wine that has been aged for at least 10 years",
+	"advancements.siscu.cnk.dino_meal.title": "Giant Appetite",
+	"advancements.siscu.cnk.dino_meal.description": "Acquire more health with a Dinosaur Feast",
+	"item.siscu.diced_tofu": "Diced Tofu",
+	"item.siscu.dino_meal": "Dinosaur Feast",
+	"item.siscu.warped_gall_wine": "Warped Gall Wine",
+
+	"book.cnk.siscu.diced_tofu": "\u3005\u0001",
+	"book.item.cnk.dino_nugget": "\u3006\u0001",
+	"book.cnk.siscu.dino_meal": "\u3007",
+	"book.cnk.siscu.tofu": "\u3004\u0001",
+	"book.cnk.siscu.warped_gall": "\u3000",
+	"cnk.siscu.diced_tofu": "Diced Tofu",
+	"item.cnk.dino_nugget": "Dino Nugget",
+	"cnk.siscu.dino_meal": "Dinosaur Feast",
+	"cnk.siscu.fried_egg": "Fried Egg",
+	"cnk.siscu.tofu": "Ancient Tofu",
+	"cnk.siscu.warped_gall": "Warped Gall",
+
+	"text.siscu.diced_tofu": "+4 HP (05:00)",
+	"text.siscu.dino_meal": "+20 HP (20:00)",
+	"text.siscu.warped_gall_wine_aging": "* per year aged"
 
 }

@@ -43,7 +43,7 @@
 								},
 								{
 									"translate": "text.siscu.config1",
-									"italic": false,
+									"italic": true,
 									"color": "gray"
 								},
 								{
@@ -53,11 +53,6 @@
 								},
 								{
 									"translate": "text.siscu.config2_2",
-									"italic": false,
-									"color": "red"
-								},
-								{
-									"translate": "text.siscu.config2_3",
 									"italic": false,
 									"color": "red"
 								}

@@ -1,0 +1,30 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "loot_table",
+                    "value": "siscu:items/combat/copper_spear",
+                    "modifier": [
+                        {
+                            "type": "minecraft:set_components",
+                            "components": {
+                                "minecraft:item_name": {"translate":"item.siscu.oxidised_copper_spear"},
+                                "item_model": "siscu_se:oxidised_copper_spear"
+                            }
+                        },
+                        {
+                            "type": "set_custom_data",
+                            "tag": {
+                                "SE_data": {
+                                    "Oxidation": 3
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -5,7 +5,7 @@ scoreboard players reset @s siscu.rotting_mob
 scoreboard players reset @s siscu.withering
 
 data merge entity @s {variant:"siscu:skeleton"}
-execute if predicate siscu:utils/is_baby run function siscu:entities/generic/stall_baby_growth
+execute if predicate siscu:utils/is_baby run function siscu:entities/generic/stall_growth/stall_baby_growth
 execute unless predicate siscu:utils/is_baby run data merge entity @s {Age:24000}
 data merge entity @s {LootTable:"siscu:entities/phage_passive_mob"}
 

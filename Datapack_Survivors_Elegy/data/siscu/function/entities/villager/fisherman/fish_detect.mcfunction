@@ -1,0 +1,2 @@
+advancement revoke @s only siscu:entities/villager_fisherman_fish_trade
+execute as @e[type=villager,predicate=siscu:entities/is_fisherman_trading_fish_fish] at @s run function siscu:entities/villager/fisherman/fish_trade

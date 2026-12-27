@@ -1,0 +1,46 @@
+
+## Discharge
+# Reduce $(DischargeAmount) charges from extremities to chest
+# helmet -> boots -> leggings -> chestplate
+scoreboard players set N siscu.volatile 0
+scoreboard players set charge siscu.volatile 0
+execute if items entity @s armor.head copper_helmet store result score charge siscu.volatile run data get entity @s equipment.head.components."minecraft:custom_data".SE_data.Charge
+$execute if score charge siscu.volatile matches $(DischargeAmount).. if score N siscu.volatile matches 0 run function siscu:items/passive_behav/charge/discharge/copper_item {Slot:"armor.head",DischargeAmount:$(DischargeAmount)}
+
+scoreboard players set charge siscu.volatile 0
+execute if items entity @s armor.feet copper_boots store result score charge siscu.volatile run data get entity @s equipment.feet.components."minecraft:custom_data".SE_data.Charge
+$execute if score charge siscu.volatile matches $(DischargeAmount).. if score N siscu.volatile matches 0 run function siscu:items/passive_behav/charge/discharge/copper_item {Slot:"armor.feet",DischargeAmount:$(DischargeAmount)}
+
+scoreboard players set charge siscu.volatile 0
+execute if items entity @s armor.legs copper_leggings store result score charge siscu.volatile run data get entity @s equipment.legs.components."minecraft:custom_data".SE_data.Charge
+$execute if score charge siscu.volatile matches $(DischargeAmount).. if score N siscu.volatile matches 0 run function siscu:items/passive_behav/charge/discharge/copper_item {Slot:"armor.legs",DischargeAmount:$(DischargeAmount)}
+
+scoreboard players set charge siscu.volatile 0
+execute if items entity @s armor.chest copper_chestplate store result score charge siscu.volatile run data get entity @s equipment.chest.components."minecraft:custom_data".SE_data.Charge
+$execute if score charge siscu.volatile matches $(DischargeAmount).. if score N siscu.volatile matches 0 run function siscu:items/passive_behav/charge/discharge/copper_item {Slot:"armor.chest",DischargeAmount:$(DischargeAmount)}
+
+execute if score N siscu.volatile matches 0 run return 0
+
+# Discharge effect
+tag @s add siscu.discharging
+scoreboard players set N siscu.volatile 0
+# lateral arc
+execute store result score x1 siscu.volatile run random value -30..30
+# vertical arch. The more negative, the more upwards the arch will go
+execute store result score y1 siscu.volatile run random value -40..-10
+
+execute on attacker at @s facing entity @n[tag=siscu.discharging,limit=1] feet rotated ~40 ~ run function siscu:items/passive_behav/charge/discharge/arc/effect
+
+execute on attacker at @s run playsound minecraft:entity.blaze.hurt ambient @a ~ ~ ~ 1 2
+execute on attacker at @s run particle minecraft:electric_spark ~ ~0.3 ~ 0.2 0.2 0.2 0.3 10
+
+execute on attacker run function siscu:items/passive_behav/charge/discharge/damage
+tag @s remove siscu.discharging
+
+
+##Proposed new behavior:
+# Clear 1 charge from the item that has less durability in that instance.
+
+# get all durabilities
+# decide which one is closer to breaking
+# act on that one 

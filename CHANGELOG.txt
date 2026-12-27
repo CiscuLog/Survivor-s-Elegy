@@ -1,6 +1,35 @@
 
 Compatible Minecraft versions: 26.3 to 26.4
 
+Survivor's Elegy v1.1.6 (27/12/2026)
++ Added "Crops and Kettle" datapack integration
++ Added CnK advancement: Giant Appetite, for eating a Dinosaur Feast
++ Added CnK advancement: Iron Gut, for drinking a Warped Gall Wine aged 10 years
++ Added CnK item: Diced Tofu. Obatined from cutting Ancient Tofu on a Cutting Board, returns 3 pieces. Each piece grants 5 minutes of HP increase
++ Added CnK item: Dinosaur Feast. Prepared in a Cooking Pot with 1 Ancient Tofu, 1 Dino Nugget, 1 Vegetable Soup and 1 Spring Salad. It will increase the player's health by 6 hearts for 20 minutes, plus 2 extra hearts if there's a cornucopia nearby. The effect will wear out gradually during the last seconds, instead of retrieving all the hearts at the same time. It has a custom model when displayed on a plate
++ Added CnK item: Warped Gall Wine. Distilled with a water bottle, a Warped Gall and any fruit. It takes 1 day to distill. Drinking it will grant the same effects as a Warped Gall. Its effects will be multiplied with the amount of years it's been aged. Effects are capped to 40 minutes of withering protection and 50 of warped food poisoning
++ Added Freezing potions can be dilluted in broths
++ Added new texture for the Infected City Maps found in pillager outposts
++ Added players joining back will trigger breach particle effects at their original spawn location
++ Added players joining back won't hear nor see the their own respawn effects, only other player's
++ Added Salmon and Trout can be caught in the Ice Caves biome
++ Added sneaking in ice caves displays pale grass particles
++ Added Stray Zombies can spawn in Ice Caves. 10% of zombies in that biome will become Stray Zombies
++ Added tooltips can be deactivated for most new items
++ Changed Breaches (markers at the player's first spawn location) are no longer markers, but locations stored in a player storage. Old breach markers will self-destruct
++ Changed Fire Spring explosions no longer rely on invisible creepers. Changed the death message from fire spring explosions to "<Player> discovered the floor was lava"
++ Changed Fire Springs are now emissive
++ Changed grass stealth particles on stony shores to be pale
++ Changed Tridents in the void only activate their loyalty effects if they're moving downwards
++ Diminished the chance for Skeletons to slip through the freezing conversion detection system
++ Fixed Cities could generate without Citadels and vice versa
++ Fixed copper tools and weapons were generating using the old CMD oxidation system
++ Fixed Fishermen could not include the custom fish trade when cycling trade stations
++ Fixed player respawn effects and score modifications would run after death, regardless of if the player had respawned yet 
++ Fixed Skeletons would always be considered "freezing"
++ Removed Fire Springs from spawning in Crimson Forests and Nether Wastes
++ Renamed "Mirage on a Bottle" to "Mirage in a Bottle"
+
 Survivor's Elegy v1.1.5 (10/12/2026)
 + Updated to 26.4. The datapack is still compatible with 26.3
 + Added entities that convert when drowning will display bubble particles on conversion

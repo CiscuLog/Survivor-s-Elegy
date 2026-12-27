@@ -28,6 +28,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/player/elytra_shootdown/flying_netherite_clouds"
+		"function": "siscu:player/elytra_shootdown/flying_netherite_clouds"
 	}
 }

@@ -9,6 +9,6 @@ execute unless score x siscu.volatile matches ..8 run data merge storage siscu:v
 execute unless score x siscu.volatile matches ..8 run scoreboard players remove x siscu.volatile 9
 
 execute store result storage siscu:volatile x int 1 run scoreboard players get x siscu.volatile
-data modify storage siscu:volatile Player set from storage siscu:world DragonSlayer
+data modify storage siscu:volatile Player set from storage siscu:world dragon_slayer
 
 function siscu:items/use/dragon_egg/lore_macro with storage siscu:volatile

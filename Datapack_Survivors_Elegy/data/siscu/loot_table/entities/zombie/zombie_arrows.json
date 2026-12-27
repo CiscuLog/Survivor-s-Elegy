@@ -46,7 +46,9 @@
 					"components": {
 						"enchantment_glint_override": false,
 						"enchantments": {
-							"siscu:infectious": 1
+							"siscu:infectious": 1,
+							"vanishing_curse": 1,
+							"binding_curse": 1
 						}
 					}
 				}

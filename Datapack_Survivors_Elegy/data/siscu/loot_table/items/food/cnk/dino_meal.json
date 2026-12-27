@@ -1,0 +1,56 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": {
+                  "translate": "item.siscu.dino_meal",
+                  "fallback": "Dino Meal"
+                },
+                "minecraft:item_model": "siscu_se:dino_meal",
+                "minecraft:food": {
+                  "nutrition": 13,
+                  "saturation": 20
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 4.0,
+                  "sound": "entity.generic.eat",
+                  "on_consume_effects": [{"type": "play_sound","sound": "entity.player.burp"}]
+                },
+                "minecraft:custom_data": {
+                  "SE_data": {"id": "siscu:dino_meal"},
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true,
+                      "crafting": true
+                    }
+                  },
+                  "cnk": {
+                    "placeable": {
+                      "model": "siscu_se:dino_meal_plated"
+                    },
+                    "ingredient": {
+                      "type": "siscu.dino_meal",
+                      "feasts": true
+                    }
+                  }
+                },
+								"minecraft:lore": [
+									{"translate":"text.siscu.dino_meal","color":"blue","italic":false}
+								]
+              }
+            },
+            "siscu:tooltip"
+          ]
+        }
+      ]
+    }
+  ]
+}

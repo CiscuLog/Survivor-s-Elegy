@@ -1,0 +1,7 @@
+{
+  "type": "unjank:group",
+  "items": [
+    { "loot": "siscu:items/food/cnk/diced_tofu", "type": "unjank:loot" },
+    { "loot": "siscu:items/food/cnk/warped_gall_wine", "type": "unjank:loot" }
+  ]
+}

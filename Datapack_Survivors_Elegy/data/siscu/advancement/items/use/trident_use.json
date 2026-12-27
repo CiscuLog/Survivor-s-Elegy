@@ -12,6 +12,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/trident/check_kill_schedule"
+		"function": "siscu:entities/trident/advancement"
 	}
 }

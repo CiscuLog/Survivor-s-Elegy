@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:entity_properties",
+	"entity":"this",
+	"predicate": {
+		"nbt": "{ VillagerData: {profession: \"minecraft:fisherman\"}, Offers: {Recipes:[{sell:{id:\"minecraft:cod\",components:{\"minecraft:custom_data\":{SE_data:{id:\"siscu:fish\"}}}}}]} }"
+	}
+}

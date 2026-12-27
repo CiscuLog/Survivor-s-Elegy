@@ -24,6 +24,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/player/hurt/mob_has_charged_copper_armor"
+		"function": "siscu:player/hurt/mob_has_charged_copper_armor"
 	}
 }

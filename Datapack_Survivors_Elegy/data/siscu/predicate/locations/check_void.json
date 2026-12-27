@@ -1,37 +1,20 @@
 {
 	"type": "minecraft:any_of",
 	"terms": [
+		{ "type": "minecraft:location_check", "predicate": { "position": { "y": { "max": -65 } } } },
 		{
-			"type": "minecraft:location_check",
-			"predicate": {
-				"position": {
-					"y": {
-						"max": -64
+			"type": "all_of",
+			"terms": [
+				{
+					"type": "inverted",
+					"term": {
+						"type": "location_check","predicate": {"dimension": "overworld"}
 					}
+				},
+				{
+					"type": "location_check","predicate": {"position": {"y": {"max": -1}}}
 				}
-			}
-		},
-		{
-			"type": "minecraft:location_check",
-			"predicate": {
-				"dimension": "minecraft:the_end",
-				"position": {
-					"y": {
-						"max": 0
-					}
-				}
-			}
-		},
-		{
-			"type": "minecraft:location_check",
-			"predicate": {
-				"dimension": "minecraft:the_nether",
-				"position": {
-					"y": {
-						"max": 0
-					}
-				}
-			}
+			]
 		}
 	]
 }

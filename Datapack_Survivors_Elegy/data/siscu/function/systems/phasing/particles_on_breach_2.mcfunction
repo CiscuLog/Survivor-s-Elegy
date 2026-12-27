@@ -1,0 +1,1 @@
+$execute in minecraft:overworld positioned $(string) if loaded ~ ~ ~ unless entity @s[distance=..4] run particle dragon_breath ~ ~0.5 ~ 0 0.25 0 0.005 10

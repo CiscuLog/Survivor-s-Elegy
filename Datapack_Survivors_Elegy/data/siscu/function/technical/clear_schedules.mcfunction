@@ -10,4 +10,4 @@ schedule clear siscu:technical/clocks/tick_2m
 
 schedule clear siscu:entities/boat/flag_clock
 schedule clear siscu:systems/drowning/tick_schedule
-schedule clear siscu:entities/trident/check_kill
+schedule clear siscu:systems/freezing/tick_schedule

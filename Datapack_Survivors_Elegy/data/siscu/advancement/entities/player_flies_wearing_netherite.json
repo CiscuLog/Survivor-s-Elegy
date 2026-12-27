@@ -24,6 +24,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/player/elytra_shootdown/flying_netherite_chance"
+		"function": "siscu:player/elytra_shootdown/flying_netherite_chance"
 	}
 }

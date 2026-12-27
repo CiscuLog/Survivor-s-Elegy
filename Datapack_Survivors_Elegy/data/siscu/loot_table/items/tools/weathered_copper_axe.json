@@ -11,7 +11,7 @@
                             "type": "minecraft:set_components",
                             "components": {
                                 "minecraft:item_name": {"translate":"item.siscu.weathered_copper_axe"},
-                                "minecraft:custom_model_data": {"floats": [2]}
+                                "item_model": "siscu_se:weathered_copper_axe"
                             }
                         },
                         {

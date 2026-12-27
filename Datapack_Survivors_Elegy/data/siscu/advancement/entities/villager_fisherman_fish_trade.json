@@ -1,0 +1,31 @@
+{
+	"parent": "siscu:entities/root",
+	"criteria": {
+		"0": {
+			"trigger":"minecraft:tick",
+			"conditions": {
+				"player": {
+					"type": "all_of",
+					"terms": [
+				{
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"looking_at": {
+								"distance": {"absolute": {"min":0,"max":10}},
+								"entity_type": "minecraft:villager",
+								"nbt": "{ VillagerData: {profession: \"minecraft:fisherman\"}, Offers: {Recipes:[{sell:{id:\"minecraft:cod\",components:{\"minecraft:custom_data\":{SE_data:{id:\"siscu:fish\"}}}}}]} }"
+							}
+						}
+					}
+				}
+			]
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "siscu:entities/villager/fisherman/fish_detect"
+	}
+}

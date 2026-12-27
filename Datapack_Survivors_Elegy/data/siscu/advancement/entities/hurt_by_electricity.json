@@ -13,6 +13,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/player/hurt/electric_shock"
+		"function": "siscu:player/hurt/electric_shock"
 	}
 }

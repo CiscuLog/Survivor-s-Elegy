@@ -16,6 +16,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/player/hurt/by_zombified_player"
+		"function": "siscu:player/hurt/by_zombified_player"
 	}
 }

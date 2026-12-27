@@ -17,6 +17,4 @@ schedule function siscu:entities/mirage_display/empty_effects 1t
 ## Healing iron golems
 execute as @e[type=iron_golem,tag=!smithed.entity] at @s run function siscu:entities/iron_golem/villager_repair/repair
 
-execute if entity @e[type=interaction,tag=siscu.player_corpse] run schedule function siscu:entities/player_corpse/update/schedule 1t
-
 schedule function siscu:technical/clocks/tick_15s 15s

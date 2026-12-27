@@ -13,11 +13,7 @@
 							"predicate": {
 								"type_specific/player": {
 									"looking_at": {
-										"distance": {
-											"absolute": {
-												"max": 10
-											}
-										},
+										"distance": { "absolute": { "max": 10 } },
 										"nbt": "{Age:0}"
 									}
 								}
@@ -32,12 +28,8 @@
 									"predicate": {
 										"type_specific/player": {
 											"looking_at": {
-												"distance": {
-													"absolute": {
-														"max": 10
-													}
-												},
-												"nbt": "{\"variant\":\"minecraft:zombified\"}"
+												"distance": { "absolute": { "max": 10 } },
+												"nbt": "{\"variant\":\"siscu:zombified\"}"
 											}
 										}
 									}
@@ -48,12 +40,8 @@
 									"predicate": {
 										"type_specific/player": {
 											"looking_at": {
-												"distance": {
-													"absolute": {
-														"max": 10
-													}
-												},
-												"nbt": "{\"variant\":\"minecraft:skeleton\"}"
+												"distance": { "absolute": { "max": 10 } },
+												"nbt": "{\"variant\":\"siscu:skeleton\"}"
 											}
 										}
 									}
@@ -64,12 +52,8 @@
 									"predicate": {
 										"type_specific/player": {
 											"looking_at": {
-												"distance": {
-													"absolute": {
-														"max": 10
-													}
-												},
-												"nbt": "{\"variant\":\"minecraft:withered_skeleton\"}"
+												"distance": { "absolute": { "max": 10 } },
+												"nbt": "{\"variant\":\"siscu:withered_skeleton\"}"
 											}
 										}
 									}
@@ -82,6 +66,6 @@
 		}
 	},
 	"rewards": {
-		"function": "siscu:entities/wolf/undead_age/advancement"
+		"function": "siscu:entities/generic/stall_growth/advancement"
 	}
 }

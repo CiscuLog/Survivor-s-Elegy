@@ -9,4 +9,4 @@ execute store result storage siscu:volatile y byte 1 run scoreboard players oper
 
 execute if score y siscu.volatile matches ..0 run damage @s 10 minecraft:starve
 
-function siscu:entities/player/apply_health_macro with storage siscu:volatile
+function siscu:player/apply_health_macro with storage siscu:volatile

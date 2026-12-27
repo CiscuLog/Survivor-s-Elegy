@@ -11,7 +11,7 @@
                             "type": "minecraft:set_components",
                             "components": {
                                 "minecraft:item_name": {"translate":"item.siscu.exposed_copper_pickaxe"},
-                                "minecraft:custom_model_data": {"floats": [1]}
+                                "item_model": "siscu_se:exposed_copper_pickaxe"
                             }
                         },
                         {

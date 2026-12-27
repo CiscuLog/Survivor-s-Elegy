@@ -17,6 +17,6 @@
         }
     },
     "rewards": {
-        "function": "siscu:entities/generic/feed_undead_baby"
+        "function": "siscu:entities/generic/stall_growth/feed_undead_baby"
     }
 }

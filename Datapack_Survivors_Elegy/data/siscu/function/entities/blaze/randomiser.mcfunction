@@ -9,6 +9,6 @@ execute if predicate siscu:utils/10_percent if biome ~ ~ ~ #siscu:fire_spring_bi
 
 execute unless entity @s[tag=siscu.fire_spring] run return 0
 
-execute if block ~ ~-1 ~ #siscu:fire_spring_blocks run return run function siscu:blocks/fire_spring/summon_fire_spring
+execute if block ~ ~-1 ~ #siscu:fire_spring_blocks run return run function siscu:blocks/fire_spring/place/summon
 execute positioned ~ ~ ~ run particle angry_villager
 function siscu:world/kill_dead

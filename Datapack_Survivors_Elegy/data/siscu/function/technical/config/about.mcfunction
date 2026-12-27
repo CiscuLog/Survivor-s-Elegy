@@ -1,7 +1,7 @@
 tellraw @s [{"translate":"\n\n\n\n%====== About ======[","bold":true},{"text":"Return","font":"siscu_se:superscript","bold":false,"color":"red","click_event":{"action":"run_command","command":"/function siscu:config"},"hover_event":{"action":"show_text","value":{"text":"Return to menu"}}},{"text":"]"}]
 
 tellraw @s [{"text":"Survivor's Elegy\n","color":"gray"}]
-tellraw @s [{"text":"Datapack Version: ","color":"gray"},{"storage":"siscu:world","nbt":"PackVersion","color":"gold"}]
+tellraw @s [{"text":"Datapack Version: ","color":"gray"},{"storage":"siscu:world","nbt":"pack_version","color":"gold"}]
 tellraw @s [{"text":"Loaded Resourcepack Version: ","color":"gray"},{"translate":"pack.siscu.version","bold":true,"color":"green","fallback": "%s","with": [{"text": "-no pack loaded-","color": "red"}]}]
 tellraw @s [{"text":"[Credits]","color":"gray","click_event":{"action": "run_command","command": "/function siscu:technical/config/credits"},"hover_event": {"action": "show_text","value": "Click to check everyone who has influenced this project"}}]
 tellraw @s [{"text":"Links:","bold": true,"color": "gray"}]

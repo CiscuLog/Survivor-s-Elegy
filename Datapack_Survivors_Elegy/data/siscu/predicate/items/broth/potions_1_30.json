@@ -9,7 +9,7 @@
                     "weapon.mainhand": {
                         "items": ["potion"],
                         "predicates": {
-                            "potion_contents": {"potions": ["long_regeneration","strong_swiftness","strong_strength","strong_leaping","slow_falling","long_poison","weakness","slowness"]}
+                            "potion_contents": {"potions": ["long_regeneration","strong_swiftness","strong_strength","strong_leaping","slow_falling","long_poison","weakness","slowness","long_freezing"]}
                         }
                     }
                 }

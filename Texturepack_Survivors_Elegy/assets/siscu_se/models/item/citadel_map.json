@@ -1,0 +1,6 @@
+{
+	"parent": "item/map",
+	"textures": {
+		"layer0": "siscu_se:item/citadel_map"
+	}
+}

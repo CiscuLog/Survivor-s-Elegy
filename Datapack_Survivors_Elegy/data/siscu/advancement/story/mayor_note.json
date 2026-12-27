@@ -21,8 +21,5 @@
 				}]
 			}
 		}
-	},
-	"rewards": {
-		"function": "siscu:advancements/clear_connections_schedule"
 	}
 }

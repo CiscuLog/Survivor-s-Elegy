@@ -1,15 +1,22 @@
 
+$execute if data storage siscu:world {pack_version:"$(pack_version)"} run return 0
+
 # Storages
+function siscu:technical/load/port/1.1.6
+
 ## check if it's updating from pre 1.21.4
-# warn if PackVersion exists but MajorUpdate doesn't
-execute if data storage siscu:world PackVersion unless data storage siscu:world MajorUpdate run schedule function siscu:technical/load/update_warning/1.21.4 5s
+# warn if pack_version exists but major_update doesn't
+execute if data storage siscu:world pack_version unless data storage siscu:world major_update run schedule function siscu:technical/load/update_warning/1.21.4 5s
 
 # Update (siscu:world)
-data merge storage siscu:world {PackVersion:"v1.1.5",MajorUpdate:1,difficulty:2}
-execute unless data storage siscu:world DragonSlayer run data merge storage siscu:world {DragonSlayer:"null"}
+$data merge storage siscu:world {pack_version:"$(pack_version)",major_update:1,difficulty:2}
+execute unless data storage siscu:world active_tooltips run data merge storage siscu:world {active_tooltips:1}
+execute unless data storage siscu:world dragon_slayer run data merge storage siscu:world {dragon_slayer:"null"}
 execute unless data storage siscu:world day_length run data merge storage siscu:world {day_length:3}
 
-# Database (siscu:database)
+# Per-player storage
+function siscu:technical/player_storage/initialise
+# Databases (siscu:database)
 function siscu:entities/enderman/list
 
 # create scoreboards

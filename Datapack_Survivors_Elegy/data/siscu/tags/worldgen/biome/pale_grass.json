@@ -14,6 +14,8 @@
     "minecraft:snowy_plains",
     "minecraft:snowy_slopes",
     "minecraft:snowy_taiga",
-    "minecraft:windswept_forest"
+    "minecraft:stony_shore",
+    "minecraft:windswept_forest",
+    {"id": "ice_caves", "required": false}
   ]
 }

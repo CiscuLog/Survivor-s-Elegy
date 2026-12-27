@@ -34,10 +34,8 @@
 								},
 								"tooltip_display": {"hidden_components": ["potion_contents"]},
 								"minecraft:lore": [
-									{"translate":"text.siscu.phage_1","color":"red","italic":false},
-									{"text":""},
-									{"translate":"text.siscu.phage_2","color":"dark_purple","italic":false},
-									{"translate":"text.siscu.phage_3","color":"red","italic":false}
+									{"translate":"text.siscu.phage_1","color":"dark_purple","italic":false},
+									{"translate":"text.siscu.phage_2","color":"red","italic":false}
 								],
 								"entity_data": {
 									"id": "arrow",
