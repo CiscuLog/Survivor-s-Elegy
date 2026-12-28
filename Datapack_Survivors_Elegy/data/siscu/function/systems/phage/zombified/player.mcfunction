@@ -1,4 +1,4 @@
-advancement revoke @s only siscu:player/zombified
+advancement revoke @s only siscu:entities/player/zombified
 
 # runs every second, regardless of location change
 # it only decreases helmet durability when exposed to sunlight
